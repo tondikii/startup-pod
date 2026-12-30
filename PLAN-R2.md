@@ -99,6 +99,29 @@ Skills CLI hanya mendokumentasikan pemasangan folder skill masing-masing, tanpa 
 
 Pertahankan aturan yang mencegah kesalahan nyata: anti-overwrite, bukti per item, respons usang, migrasi, rilis pertama. Buang kalimat yang hanya mengulang kemampuan umum model.
 
+### Nasib aturan R1 dari gates, state dan git
+
+| Aturan R1 | Tempat di R2 |
+|---|---|
+| Tabel G1, arah, preview, G2, G3, Final | `shared/record.md`, tabel persetujuan |
+| Persetujuan eksplisit pada objek dan revisi, pujian atau diam bukan persetujuan, tidak dirangkap | `shared/record.md`, "What counts as approval" |
+| Perubahan hanya membuka ulang gate terkait | `shared/record.md` |
+| Izin mutu bukan izin rilis | `shared/record.md`, `shared/git.md`, `pod-ship` |
+| Satu penulis catatan, satu blok status, tanpa rahasia, tidak disimpan di folder skill | `shared/record.md`, "Status block" |
+| Resume membandingkan catatan dengan keadaan nyata, pertanyaan tertunda diulang, rilis terputus diperiksa dulu | `shared/record.md`, "Resume" |
+| Pakai ulang worker, tanpa compact rutin, reviewer konteks baru | `shared/team.md` |
+| Lima aturan Git | `shared/git.md`, butir 1–6 |
+
+Yang dibuang atau berubah, beserta alasannya:
+
+| Aturan R1 | Alasan |
+|---|---|
+| Handoff ringkas bila penyimpanan tidak tersedia | Semua harness target dapat menulis ke proyek |
+| Rujukan ID pesan untuk tiap persetujuan | Tidak tersedia seragam antar harness. Kutipan, hash pendek dan tanggal cukup untuk melacak |
+| Riwayat keputusan dan delta kerja rinci di blok status | Penyebab blok 45 baris. Riwayat ada di Git |
+| Frontend membantu Design untuk framework yang sulit | Starter sudah berjalan sebelum layar dibuat |
+| Bertanya dulu sebelum menyimpang dari versi stabil terbaru | Principal memilih set terbaru yang saling cocok dan mencatatnya satu baris. Founder ditanya hanya bila biaya, scope atau dukungan berubah |
+
 ### Isi wajib per file baru
 
 **`shared/ask.md`**

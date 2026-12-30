@@ -9,7 +9,7 @@ Read [how to ask](references/shared/ask.md) and [approvals](references/shared/re
 
 Start from the approved spec. Without one, read the project and settle audience, core task and platform with at most three questions. If the scope itself is unclear, use [pod-discover](../pod-discover/SKILL.md).
 
-If the product already has a design system, reuse it. Skip Direction and Preview, design only the new screens and show them with the plan.
+If the product already has a design system, reuse it. Skip Direction and Preview. A control or state added to an existing screen needs only words in the plan. A whole new screen or flow is built inside the app on fixture data and shown with the plan. Never make a separate mockup file.
 
 ## Order of work
 

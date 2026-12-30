@@ -27,7 +27,7 @@ If one is not installed, stop at that step and give the command `npx skills add 
 
 **Fix** — hand over to pod-fix. No other file, role or approval.
 
-**Feature** — inspect the product, settle scope with at most three questions, and write one file of at most 120 lines with scope, acceptance, contract changes, tasks and test cases. Include new screens from pod-design when the UI changes. Ask for **Plan**. Build, run the independent checks, ask for **Result**.
+**Feature** — inspect the product, settle scope with at most three questions, and write one file of at most 120 lines with scope, acceptance, contract changes, tasks and test cases. Describe an addition to an existing screen in words. Use pod-design before the plan only when a whole new screen or flow has to be seen first, built inside the app, never as a separate mockup file. Ask for **Plan**. Build, run the independent checks, ask for **Result**.
 
 **Product**
 
