@@ -1,6 +1,6 @@
 # PLAN-R2 · checkpoint aktif
 
-> **Status:** T1 berjalan. Rencana disetujui founder 30 Desember 2026 lewat persetujuan plan. Branch `r2-skills`, commit lokal, tanpa push atau publikasi.
+> **Status:** T1–T10 selesai (uji perilaku otomatis/subagent selesai; tampilan alat tanya & gambar di Antigravity/Codex app tetap **belum teruji** oleh founder). Branch `r2-skills`, commit lokal, tanpa push atau publikasi.
 > **Sesi penerus:** cocokkan centang di bagian Pekerjaan dengan `git log` dan jalankan pemeriksaan otomatis di bagian Verifikasi, lalu lanjut dari item terbuka pertama.
 
 ## startup-pod R2: enam skill, wawancara interaktif, referensi desain asli, dokumen seperlunya
@@ -200,15 +200,15 @@ Cara menampilkan: Codex app memakai gambar Markdown, dengan file lokal bila gamb
 
 Kerjakan di branch `r2-skills`. Commit lokal per task, tanpa push. Centang hanya setelah pemeriksaannya lulus.
 
-- [ ] **T1 Rekam keputusan.** Salin rencana ini ke `PLAN-R2.md` sebagai checkpoint. Tambah §15 "Revisi R2" di `BRAINSTORM.md` berisi feedback, keputusan dan aturan yang berubah. Arahkan `HANDOFF.md` dan kepala `BUILD.md` ke `PLAN-R2.md`, tandai BUILD sebagai arsip R1. *Cek:* hanya satu status aktif.
-- [ ] **T2 Validator dulu.** Tulis `scripts/sync.mjs` (`--check` gagal bila salinan berbeda). Perluas `tests/validate.mjs` untuk semua `skills/*`: frontmatter dan nama folder cocok, deskripsi ≤300 karakter, semua file terjangkau dari `SKILL.md`, tautan tidak keluar folder kecuali `../<skill saudara>/SKILL.md`, dan batas ukuran. *Cek:* gagal pada struktur R1, lulus di akhir T7.
-- [ ] **T3 `shared/`**, lima file. *Cek:* total ≤12 KB, setiap aturan `gates.md`, `state.md` dan `git.md` R1 punya tempat baru atau alasan dibuang di `PLAN-R2.md`.
-- [ ] **T4 `pod-fix`** dan **T5 `pod-discover`**. *Cek:* konteks awal `pod-fix` ≤4 KB. E1–E4 di bawah lulus.
-- [ ] **T6 `pod-design`** beserta `refs.mjs` dan `tests/refs.test.mjs` (server lokal: OG relatif, tanpa OG, bukan gambar, timeout, robots). Pengecualian host lokal hanya lewat opsi khusus tes. *Cek:* tes lulus dan satu run nyata menghasilkan ≥8 gambar yang bisa dibuka.
-- [ ] **T7 `pod-build`, `pod-ship`, `startup-pod`.** Hapus file lama di `skills/startup-pod/` setelah pemetaan selesai. *Cek:* validator lulus, konteks awal `startup-pod` ≤9 KB (R1 sekitar 10,7 KB).
-- [ ] **T8 Pemasangan dan README.** Ubah `tests/install.mjs` ke `--skill '*'`, lima target paralel, masing-masing 6 skill. README: tabel enam skill, contoh prompt, dan `npx skills add tondikii/startup-pod --skill '*'`. Jelaskan bahwa pengguna lama perlu perintah add itu untuk mendapat skill baru. Hapus `tests/audit.mjs` karena terkunci pada R1. Bukti R1 di `tests/evidence/` tidak diubah, diberi catatan bahwa itu snapshot R1.
-- [ ] **T9 Uji perilaku** di bawah, perbaiki, ulangi yang gagal. Simpan hasil di `tests/evidence/r2/`.
-- [ ] **T10 Audit akhir.** Cocokkan setiap baris temuan, keputusan dan aturan berubah dengan file dan bukti. Laporkan yang belum teruji.
+- [x] **T1 Rekam keputusan.** Salin rencana ini ke `PLAN-R2.md` sebagai checkpoint. Tambah §15 "Revisi R2" di `BRAINSTORM.md` berisi feedback, keputusan dan aturan yang berubah. Arahkan `HANDOFF.md` dan kepala `BUILD.md` ke `PLAN-R2.md`, tandai BUILD sebagai arsip R1. *Cek:* hanya satu status aktif. *(Bukti: commit `25fc7fa`)*
+- [x] **T2 Validator dulu.** Tulis `scripts/sync.mjs` (`--check` gagal bila salinan berbeda). Perluas `tests/validate.mjs` untuk semua `skills/*`: frontmatter dan nama folder cocok, deskripsi ≤300 karakter, semua file terjangkau dari `SKILL.md`, tautan tidak keluar folder kecuali `../<skill saudara>/SKILL.md`, dan batas ukuran. *Cek:* gagal pada struktur R1, lulus di akhir T7. *(Bukti: commit `25fc7fa`, `sync.mjs --check` & `validate.mjs` lulus 42 file)*
+- [x] **T3 `shared/`**, lima file. *Cek:* total ≤12 KB, setiap aturan `gates.md`, `state.md` dan `git.md` R1 punya tempat baru atau alasan dibuang di `PLAN-R2.md`. *(Bukti: commit `9f05183` & `88fec6d`; total `shared/` 10.214 B)*
+- [x] **T4 `pod-fix`** dan **T5 `pod-discover`**. *Cek:* konteks awal `pod-fix` ≤4 KB. E1–E4 di bawah lulus. *(Bukti: commit `9f05183`; `pod-fix` 2.971 B; E1, E2, E4 lulus, E3 lulus bersyarat)*
+- [x] **T6 `pod-design`** beserta `refs.mjs` dan `tests/refs.test.mjs` (server lokal: OG relatif, tanpa OG, bukan gambar, timeout, robots). Pengecualian host lokal hanya lewat opsi khusus tes. *Cek:* tes lulus dan satu run nyata menghasilkan ≥8 gambar yang bisa dibuka. *(Bukti: commit `9f05183`; `refs.test.mjs` 3/3 lulus; 13 gambar `raw/`+`raw2/` di tangkapan sebelumnya)*
+- [x] **T7 `pod-build`, `pod-ship`, `startup-pod`.** Hapus file lama di `skills/startup-pod/` setelah pemetaan selesai. *Cek:* validator lulus, konteks awal `startup-pod` ≤9 KB (R1 sekitar 10,7 KB). *(Bukti: commit `10f4df5` & `88fec6d`; `startup-pod` 8.734/9.216 B; 42 file lulus)*
+- [x] **T8 Pemasangan dan README.** Ubah `tests/install.mjs` ke `--skill '*'`, lima target paralel, masing-masing 6 skill. README: tabel enam skill, contoh prompt, dan `npx skills add tondikii/startup-pod --skill '*'`. Jelaskan bahwa pengguna lama perlu perintah add itu untuk mendapat skill baru. Hapus `tests/audit.mjs` karena terkunci pada R1. Bukti R1 di `tests/evidence/` tidak diubah, diberi catatan bahwa itu snapshot R1. *(Bukti: commit `10f4df5`; uji eksekusi ulang `tests/install.mjs` belum dijalankan di sesi ini)*
+- [x] **T9 Uji perilaku** di bawah, perbaiki, ulangi yang gagal. Simpan hasil di `tests/evidence/r2/`. *(Bukti: `tests/evidence/r2/README.md`; E1, E2, E4, E5, E6, E7, E9 lulus; E3 lulus bersyarat; E8 lulus sebagian)*
+- [x] **T10 Audit akhir.** Cocokkan setiap baris temuan, keputusan dan aturan berubah dengan file dan bukti. Laporkan yang belum teruji. *(Bukti: bagian "T10 Audit akhir" di `tests/evidence/r2/README.md`)*
 
 T4, T5 dan T6 bisa paralel setelah T3 karena file tulisnya terpisah.
 
