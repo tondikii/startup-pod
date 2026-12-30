@@ -20,6 +20,7 @@ Dokumen ini menyatukan percakapan yang berulang. **Keputusan** berasal dari arah
 12. [Phase 3 — Parallel Build](#build)
 13. [Phase 4 — Verification & Ship](#ship)
 14. [Lintas harness, instalasi dan kesinambungan lintas sesi](#resume)
+15. [Revisi R2 — hasil uji pertama](#r2)
 
 <a id="tim"></a>
 ## 1. Tujuan dan tim
@@ -694,3 +695,35 @@ Alternatif yang dibahas adalah mengunci hanya Codex atau Claude Code, mendukung 
 
 Hal berikut bisa dituntaskan saat desain skill. Tentukan sumber status, bukti approval per revisi dan cara resume sebelum agent melanjutkan. Tetapkan respons bila sub-agent tidak tersedia tanpa berpura-pura menjalankan tim paralel. Konfirmasikan default dokumentasi PM adaptif dan readiness review sesuai risiko. Pilih struktur role, references, templates dan helper checklist sesuai kebutuhan. Tentukan skenario uji lintas sesi, termasuk kasus rilis yang belum diizinkan, mekanisme auto-deploy yang sudah aktif serta kegagalan pascarilis. Gunakan hasil uji untuk mengecek kesetiaan implementasi terhadap keputusan founder.
 
+<a id="r2"></a>
+## 15. Revisi R2 — hasil uji pertama (30 Desember 2026)
+
+**Asal.** Founder memakai startup-pod di Antigravity untuk aplikasi reservasi barbershop. Fase 2 belum selesai, tetapi sudah ada enam dokumen berukuran 317 KB, tanpa starter, plan atau layar. Bagian ini mengalahkan bagian sebelumnya bila bertentangan.
+
+**Feedback founder.**
+
+1. Jangan hanya satu skill.
+2. Wawancara harus interaktif di level harness, satu pertanyaan setiap kali, tiga opsi dengan rekomendasi dan isian bebas. Konfirmasi memakai Ya atau Tidak, dan Tidak bisa disertai alasan.
+3. Referensi UI/UX ditampilkan sebagai gambar karya nyata yang bagus di percakapan, seperti contoh Codex. Bukan halaman HTML.
+4. Utamakan token dan waktu sesedikit mungkin tanpa menurunkan hasil. Bug kecil jangan terbebani boilerplate.
+
+**Keputusan founder.**
+
+| Hal | Keputusan |
+|---|---|
+| Jumlah skill | Enam: startup-pod, pod-discover, pod-design, pod-build, pod-ship, pod-fix |
+| Persetujuan | Ikuti ukuran kerja. Bug jelas 0, bug ambigu 1, fitur di produk yang ada 2, produk baru 4. Izin rilis selalu terpisah |
+| Wawancara | Maksimal 5 pertanyaan, sisanya default yang dikonfirmasi sekali |
+
+**Aturan lama yang berubah.**
+
+| Sebelumnya | Sekarang |
+|---|---|
+| §1 B2, spesialis terpisah untuk semua pekerjaan | Tetap untuk fitur dan produk. Bug kecil dikerjakan agent utama, dengan pemeriksa independen hanya untuk risiko nyata |
+| §2 empat gate berlaku untuk bug kecil | Mengikuti ukuran kerja di atas |
+| §3 cek kesiapan paralel oleh Principal, UX dan QA | PM memeriksa sendiri. Satu spesialis dipanggil hanya bila satu risiko menentukan scope |
+| §8 riset visual menunggu app-flow | Pencarian referensi mulai setelah G1. Pembuatan layar tetap menunggu alur |
+| §10 langkah rinci tiap kasus di fase 2 | Satu baris per kasus. Langkah rinci ditulis sebagai kode tes di fase 4 |
+| §13 dokumen hosting tersendiri | Satu bagian di architecture.md |
+
+**Tetap berlaku.** Dua review desain, satu penulis per file, E2E di fase 4, izin rilis terpisah, checklist teknis langsung dicentang, dan satu core lintas harness. Rancangan rinci dan status ada di [PLAN-R2.md](PLAN-R2.md).

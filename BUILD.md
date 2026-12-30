@@ -1,6 +1,8 @@
 # BUILD · startup-pod · R1
 
-**Checkpoint resmi — implementasi dan audit lokal selesai.** Founder menyetujui R1 lewat pesan “Aku menyetujui BUILD.md”. SHA-256 R1 sebelum perubahan status `2AC2CB5F2451C9E9D5F744C360B8BB57527757DA340293D41CF56C62CCA02E89`. T10b ditutup dengan batas pengujian per harness. T10c memetakan 138 ID ke 10 task dan lokasi paket. Semua 138 ID tertaut ke kasus, dengan 73 observasi awal dan 65 dari [sepuluh skenario lokal lanjutan](tests/evidence/local65/index.md). Kolom Local65Evidence menunjukkan jenis bukti. Publikasi dan deployment di luar otorisasi.
+> **Arsip R1.** Status aktif ada di [PLAN-R2.md](PLAN-R2.md). Path dan aturan di bawah menggambarkan R1 dan tidak diperbarui lagi.
+
+**Checkpoint terakhir R1 — implementasi dan audit lokal selesai.** Founder menyetujui R1 lewat pesan “Aku menyetujui BUILD.md”. SHA-256 R1 sebelum perubahan status `2AC2CB5F2451C9E9D5F744C360B8BB57527757DA340293D41CF56C62CCA02E89`. T10b ditutup dengan batas pengujian per harness. T10c memetakan 138 ID ke 10 task dan lokasi paket. Semua 138 ID tertaut ke kasus, dengan 73 observasi awal dan 65 dari [sepuluh skenario lokal lanjutan](tests/evidence/local65/index.md). Kolom Local65Evidence menunjukkan jenis bukti. Publikasi dan deployment di luar otorisasi.
 
 [Focus3](tests/evidence/focus3/README.md) menambah bukti TEAM07, RESUME04 dan REVIEW03. Pekerja FE melanjutkan dari checkpoint, memperbaiki dua layar melalui satu aturan CSS, lalu satu reviewer desain independen memeriksa keduanya. Hasil geometri Edge naik dari 2/4 menjadi 4/4. Uji input Edge pada pratinjau Reading list lulus di 320 dan 960 CSS px untuk Tab, fokus terlihat, Enter, Space, klik Back, pemulihan fokus dan kueri. Uji independen X2 lulus 8/8 pada simulasi.
 

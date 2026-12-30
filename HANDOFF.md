@@ -1,6 +1,6 @@
 # Melanjutkan pembuatan skill startup-pod
 
-**Checkpoint resmi** — Lihat [BUILD.md](BUILD.md) untuk status, revisi, bukti persetujuan dan langkah berikut yang diizinkan.
+**Checkpoint resmi** — Lihat [PLAN-R2.md](PLAN-R2.md) untuk status, keputusan dan langkah berikut. Isi di bawah adalah panduan pembuatan R1 dan disimpan sebagai arsip.
 
 ## Jalur hemat yang disarankan — satu sesi baru, dua prompt
 
