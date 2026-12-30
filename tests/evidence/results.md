@@ -1,5 +1,7 @@
 # Local validation · 2026-12-30 UTC+7
 
+> **R1 snapshot.** These results describe the single-skill version at commit `cbd496b`. They say nothing about the current six skills. See [R2 evidence](r2/README.md).
+
 Snapshot SHA-256 `2886a45d68ddc991c511116271092760fd5dec925eda813acb43ae2cd122a251` over sorted relative paths and normalized LF contents using [validate.mjs](../validate.mjs). Windows, Node 26.13.0, local checkout without a Git commit. No real release target. Runtime measurements and per-turn token counts unavailable except timestamps in worker records.
 
 ## Package checks

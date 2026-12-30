@@ -14,7 +14,7 @@ The founder should see real, excellent work and know within a minute which way t
 3. Find pages by web search, for example `site:awwwards.com/sites barbershop` or `site:screensdesign.com/showcase booking`. Search in English as well as the founder's language.
 4. Get the image, in this order:
    - the host's own image search
-   - the bundled [fetcher](../scripts/refs.mjs): `node <this skill>/scripts/refs.mjs --out <temporary folder> <page> <page> ...`. It saves up to dozens of preview images in one run and prints title, award, size and file
+   - the bundled [fetcher](../scripts/refs.mjs): `node <this skill>/scripts/refs.mjs --out <temporary folder> <page> <page> ...`. It fetches the pages in parallel, saves each preview image and prints its title, award, size and file
    - a screenshot of the live site in the host's browser, best for real product screens
 
 Where to look. Access was checked in December 2026 and may change.

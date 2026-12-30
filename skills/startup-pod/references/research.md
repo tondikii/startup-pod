@@ -1,8 +1,0 @@
-# Research for a specific product decision
-
-UX studies navigation, interaction and recovery before the application flow is ready. Design then reuses the findings and explores composition, typography, color, detail and character. Share links and conclusions in the current work. Route discoveries that change differentiation or scope to PM.
-
-1. Frame the decision with platform, category, audience, use context, goal, interaction complexity and brand. Choose a suitable catalog. Candidates include Mobbin or Page Flows for journeys, ScreensDesign for mobile controls, Refero or SaaSFrame for dashboards, Behance for identity, Awwwards or Land-book for creative websites. Check relevance and access at use time. Skip irrelevant catalogs.
-2. Also inspect comparable live products and work from other categories solving the same interaction or visual problem. Explore independent sources in parallel when useful. Prefer actual screens and transitions over promotional claims. Distinguish direct observation, descriptions and hypotheses. If a login or paywall blocks inspection, try accessible alternatives. Disclose limits if research remains blocked.
-3. Evaluate fit, proportion, detail, type hierarchy, usability, distinctiveness, consistency across screens and states, accessibility and implementation cost. Reject generic near-duplicates, device-frame effects and ideas that fail with realistic content. Popularity alone carries little weight.
-4. For each retained reference provide an accessible screenshot when available or a specific working link, the element worth studying, why it fits, weaknesses and what to avoid. Apply principles to original work. Preserve room for creative judgment across products and models.

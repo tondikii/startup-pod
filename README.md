@@ -2,120 +2,92 @@
 
 **Put a startup team in your pocket.**
 
-Install `tondikii/startup-pod` with one command and lead a team of AI coding agents from your editor or terminal. Get product management, a technical lead, UX, frontend, backend, and QA for your web or mobile app, right in the coding agent you already use.
+Six skills that turn the coding agent you already use into a product team: discovery, design, engineering, QA and release for web and mobile apps. You are the founder. You click through short decisions, and the team does the rest.
 
-## Install and invoke
+## Install
 
-With **Node.js 22.20 or newer**, run this from the root of the app you want to work on and select your coding agent when prompted.
-
-```sh
-npx skills add tondikii/startup-pod --skill startup-pod
-```
-
-To select Codex and skip the prompts, use the agent and auto-confirm flags.
+With **Node.js 22.20 or newer**, run this in the root of your app and pick your coding agent.
 
 ```sh
-npx skills add tondikii/startup-pod --skill startup-pod -a codex -y
+npx skills add tondikii/startup-pod --skill '*'
 ```
 
-Reload your agent or start a fresh session. The installer copies or links the Markdown skill and its supporting files. Startup Pod requires no build step, service credentials, or specific model. [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+Add `-a codex -y` (or `claude-code`, `antigravity`, `antigravity-cli`, `opencode`) to skip the prompts. Reload your agent afterwards.
 
-| Coding agent | How to find or invoke Startup Pod |
-| --- | --- |
-| Codex | Select or mention `$startup-pod`. |
-| Claude Code | Invoke `/startup-pod`. |
-| Antigravity app or CLI | Choose Startup Pod in the skill picker. CLI install targets are `antigravity` and `antigravity-cli`. |
-| OpenCode | Ask OpenCode to load `startup-pod`. Run `opencode debug skill` to check discovery. |
+**Already using the single-skill version?** Run the same command. Updating the old skill alone does not bring in the five new ones.
 
-## Why Startup Pod?
+## The skills
 
-A coding chat can jump straight from a prompt to a patch. Startup Pod gives you a team workflow around the code.
+| Skill | Use it to | Stops when |
+|---|---|---|
+| `startup-pod` | Take an idea or a feature all the way, or resume a project | You decide on each approval |
+| `pod-discover` | Turn a rough idea into a short spec through a quick interview | You approve the scope |
+| `pod-design` | Choose a look from real, high-quality references, then try real screens | You approve the screens |
+| `pod-build` | Set up the project, plan it and build features in parallel | The feature works end to end |
+| `pod-ship` | Test and review independently, then release if you allow it | You have a clear verdict |
+| `pod-fix` | Fix a bug or make a small change, with proof | The fix is tested |
 
-- **Agree on what to build.** A product manager turns your idea or bug report into a scope you can approve and acceptance criteria the team can test.
-- **Give specialists room to work.** The technical lead and UX start in parallel, with QA planning joining once the user flow is ready. Frontend and backend can build concurrently when dependencies and worker capacity allow.
-- **Review the evidence before you ship.** Independent QA checks the integrated candidate against the agreed criteria. You decide whether it clears the quality bar and separately authorize any release.
+Call one by name: `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
 
-## Try it on a project
+## Try it
 
-Paste one of these prompts into your coding agent.
+> Use startup-pod. I want an app where barbershop customers book a slot without chatting.
 
-**New app**
+> Use pod-design. Show me directions for a barbershop booking site.
 
-> Use startup-pod. I want to help local shops manage pickup orders on mobile. Start with discovery and help me decide what belongs in the first version.
+> Use pod-fix. Search filters disappear after I open an item and go back.
 
-**Feature or bug**
+## What to expect
 
-> Use startup-pod. Search filters disappear after I open an item and go back. Inspect the current behavior, agree on the expected result with me, and plan the fix.
+**The process fits the size of the work.**
 
-**Resume an existing project**
+| Work | Your approvals | Documents |
+|---|---|---|
+| Bug or small change | None, or one question if the right behavior is unclear | None |
+| Feature in an existing product | Plan, Result | One short file |
+| New product | Scope, foundation and plan, working build, final | Short files with fixed size limits |
 
-> Use startup-pod. Resume from our active implementation plan, reconcile it with the working tree and saved test evidence, and tell me which decision is pending.
+A new look adds two choices, the direction and a preview of the first screens. Publishing, deploying or buying anything always needs its own permission.
 
-## How Startup Pod works
+**Questions you can click.** One question at a time with three options, a recommendation and room for your own answer. A new product needs at most five. The rest become defaults that you confirm once.
 
-You’re the founder. Each phase ends with a decision only you can make.
+**References you can see.** Directions are built from images of real products and award-recognized sites, with links to explore.
+
+**Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. QA checks the integrated product independently.
 
 ```mermaid
-flowchart TD
-    subgraph discovery["1. Discovery"]
-        scope["PM defines scope and acceptance criteria"]
-    end
-    scope --> g1{"Founder reviews<br/>Scope and success criteria"}
-    g1 -->|Approved| foundationStart
-
-    subgraph foundation["2. Foundation & design"]
-        foundationStart["Start technical and design work"]
-        foundationStart --> lead["Technical lead<br/>Architecture and contracts"]
-        foundationStart --> ux["UX<br/>User flows and interactive preview"]
-        ux -->|Flows ready| qaPlan["QA<br/>Test planning"]
-        lead --> plan["Foundation and build plan"]
-        ux --> plan
-        qaPlan --> plan
-    end
-    plan --> g2{"Founder reviews<br/>Foundation and build plan"}
-    g2 -->|Approved| buildStart
-
-    subgraph implementation["3. Implementation"]
-        buildStart["Build in parallel where dependencies allow"]
-        buildStart --> backend["Backend"]
-        buildStart --> frontend["Frontend"]
-        backend --> candidate["Integrated candidate"]
-        frontend --> candidate
-    end
-    candidate --> g3{"Founder reviews<br/>Candidate for verification"}
-    g3 -->|Approved| verify
-
-    subgraph release["4. Verification & release"]
-        verify["Independent QA and review<br/>Check the same candidate"]
-    end
-    verify --> g4{"Founder reviews<br/>Evidence and release readiness"}
-    g4 -->|Explicit release authorization| ship["Release to the approved target"]
+flowchart LR
+    idea([Idea]) --> discover["pod-discover"] --> g1{Scope}
+    g1 --> base["pod-build<br/>starter and plan"]
+    g1 --> look["pod-design<br/>direction and preview"]
+    base --> g2{Plan}
+    look --> g2
+    g2 --> build["pod-build<br/>features"] --> g3{Working build}
+    g3 --> ship["pod-ship<br/>QA and review"] --> final{Final}
+    final -->|separate permission| live([Release])
+    bug([Bug]) --> fix["pod-fix"] --> done([Tested fix])
 ```
 
-When design work is in scope, you also review the visual direction and try an interactive preview before approving the foundation and build plan. Any release requires your explicit authorization for the specific candidate, destination, and action.
+## Depends on your agent
 
-**The work scales.** A small bug may need only a short spec and checklist. A new app can use the full product, design, engineering, and QA workflow, with independent review and DevOps where relevant. The four founder decisions apply at either scale.
+- **Clickable questions** use your agent's own question tool. Without one, questions appear in chat, still one at a time. In Codex outside Plan mode you may need `default_mode_request_user_input = true` under `[features]` in `~/.codex/config.toml`.
+- **Images** show in agents that can draw them. A terminal gives you links and saved files instead.
+- **Parallel work** needs an agent that can start workers. Without it, the pod says so and asks how to continue.
 
-**Shared checkpoints make work resumable.** The orchestrator keeps one plan current and records decisions, permission boundaries, and valid test evidence across handoffs. On resume, the pod checks the saved state against the working tree before moving forward.
+[What has been tested, and what has not](tests/evidence/r2/README.md)
 
-## Skill and host details
+## Maintain
 
-From the target application, load the installed skill and follow its relative links to the state and gate guides. [Startup Pod skill](skills/startup-pod/SKILL.md)
-
-Delegation, concurrency, tools, and permissions depend on your host. If it can’t spawn specialist workers, Startup Pod reports the limitation, pauses affected work, and asks you to switch hosts or explicitly choose limited solo operation. [Local verification results and remaining gaps](tests/evidence/results.md)
-
-## Maintainer checks
-
-Verify the packaged skill and its relative links.
+Shared guides live in `shared/` and are copied into each skill, so any skill also works when installed alone.
 
 ```sh
+node scripts/sync.mjs
 node tests/validate.mjs
+node --test tests/refs.test.mjs
 ```
 
-Test clean project installs by passing the path to the Skills CLI entry file and a new directory outside this repo.
+Check clean installs with the path to the Skills CLI entry file and a new folder outside this repository.
 
 ```text
-node tests/install.mjs <path-to-cli.mjs> <new-directory-outside-repo>
+node tests/install.mjs <path-to-cli.mjs> <new-folder-outside-repo>
 ```
-
-For an **offline install**, copy the complete skill directory into your agent’s project skills directory. [Skill directory](skills/startup-pod)
