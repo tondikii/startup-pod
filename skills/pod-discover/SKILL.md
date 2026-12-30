@@ -31,11 +31,13 @@ Check it yourself before showing it:
 - Could a designer find every screen, and every empty, failed, refused or conflicting case, without setting policy?
 - Could a tester name the pass and fail result of every critical journey?
 - What happens when two people act at once, time runs out, access is refused, or something is removed while in use?
+- When a record is changed instead of created: what may change, does it clash with its own old value, which states are final?
+- With sign-in or private links: who creates the first owner, who may add others, what does a failed attempt reveal, how are guesses limited and access withdrawn?
 
 Close each gap with a rule or a default. Ask only if it belongs in the budget.
 
 ## 4. Confirm
 
-For a product, show at most ten lines on the problem, first version, exclusions and biggest risk, up to seven defaults that matter to the founder, and the link to the spec. Put any other default in the spec and say how many are there. Then ask one Yes or No question for G1. On Yes, record it in the status block. Approval opens foundation and design, not feature code.
+For a product, show at most ten lines on the problem, first version, exclusions and biggest risk, up to seven defaults that matter to the founder, including local commits of finished steps, and the link to the spec. Put any other default in the spec and say how many are there. Then ask one Yes or No question for G1. On Yes, record it in the status block. Approval opens foundation and design, not feature code.
 
 When called on its own, stop here and name the next step, usually [startup-pod](../startup-pod/SKILL.md) or [pod-design](../pod-design/SKILL.md).

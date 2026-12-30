@@ -15,8 +15,8 @@ New visual language adds two choices inside the design work, **Direction** and *
 | Approval | Show | Unlocks |
 |---|---|---|
 | G1 | Problem, first-version scope, exclusions, defaults | Foundation and design |
-| Direction | Three directions built from real references | One or two real screens |
-| Preview | Those screens running, simulated parts named | The remaining screens, on fixture data |
+| Direction | Two or three directions with real references, or one built on the founder's | One to three preview screens |
+| Preview | Those screens clickable, simulated parts named | The remaining screens, and porting them |
 | G2, or Plan | Screens, running starter, contracts, hosting and cost, task plan, open risks | Production feature code |
 | G3 | The integrated product, acceptance results, remaining mocks | Independent verification |
 | Final, or Result | Evidence for one exact revision, open risks, readiness | Handoff only |
@@ -32,12 +32,12 @@ After a change, reopen only the approval it touches: scope goes to G1, agreed UX
 Keep one block of at most 12 lines at the top of the active document: the spec first, then the plan once it exists, leaving a one-line pointer behind. Only the main agent writes it. The Fix lane needs one only when work stops unfinished.
 
     Lane and phase · waiting for · next permitted action
-    Approved: object, short content hash, founder's words, date
+    Approved: object, commit or hash without this block, founder's words, date
     Not permitted yet
     Last evidence: command, result, revision
     Blocked: cause, who or what clears it
 
-Update it at each approval, blocker, contract change and handoff. Leave out secrets, transcripts and history. Never store project state inside an installed skill.
+**Before asking for an approval or choice, write it under "waiting for"** with links to what you show, so a new session can ask it again. Also update at each answer, blocker, contract change and handoff. Leave out secrets, transcripts and history. Never store project state inside an installed skill.
 
 ## Resume
 

@@ -73,7 +73,7 @@ Not sure? Start with `startup-pod`. It chooses the right path and brings in the 
 |---|---|---|
 | **`startup-pod`** | Take an idea or feature all the way, or resume a project | The whole team, led for you |
 | **`pod-discover`** | Turn a rough idea into a clear scope | A short spec you approved |
-| **`pod-design`** | Find a look, or design new screens | Real references, then working screens |
+| **`pod-design`** | Choose a look, design screens, or audit a UI | A clickable HTML preview that engineers copy exactly |
 | **`pod-build`** | Set up, plan and build what was agreed | Features integrated end to end |
 | **`pod-ship`** | Test, review and prepare a release | A clear verdict: ready, not ready, or your decision |
 | **`pod-fix`** | Fix a bug or make a small change | A tested fix, without the ceremony |
@@ -86,12 +86,13 @@ Each skill also works on its own:
 
 > Use pod-fix. Search filters disappear after I open an item and go back.
 
-**Calling a skill by name:** `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
+**Calling a skill by name:** `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it. With smaller models, always use the name, because they may not pick a skill themselves.
 
 ## Why Startup Pod
 
 - **Decisions, not questionnaires.** A new product takes at most five scope questions, a feature three, a fix one. Sensible defaults cover the rest, and you confirm them once.
-- **Design you can see before you commit.** Choose from three directions built on images of real products and recognized sites, then try one or two real screens before the rest are made.
+- **Design you can see before you commit.** Compare two or three directions built on real references, pick one of three color palettes, then click through a preview. Have references of your own? Send them and the designer starts there.
+- **A design that survives the build.** The preview is plain HTML, CSS and JavaScript, so you can try it before the app exists. The frontend engineer then ports it to your framework and compares the two at the same screen sizes.
 - **Specialists working in parallel.** Product, UX, design, architecture, frontend, backend, DevOps, QA and review each have a focused job. Only the ones your change needs are called in.
 - **Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. Every document has a size limit.
 - **A second pair of eyes.** QA tests the integrated product independently, and risky code goes to a reviewer who did not write it.
@@ -107,7 +108,7 @@ Each skill also works on its own:
 | **Feature:** something new in an existing product | Plan → Result | One short file |
 | **Product:** a new app or major change of direction | Scope → Plan → Working build → Final | A few short files |
 
-A new visual style adds two quick choices: the direction and a preview.
+A new visual style adds three quick choices: direction, colors and a preview. Products with a design system skip them and are designed directly in the app.
 
 **Three lanes, one entrance.** `startup-pod` picks the lightest lane that fits. Yellow is your decision, blue is the pod's work and green is what you get.
 
@@ -138,8 +139,9 @@ flowchart TB
 
     subgraph P2["2 · Foundation and design"]
         direction LR
-        refs("<b>pod-design</b><br/>real references") --> direction{{Direction}} --> preview("<b>pod-design</b><br/>1–2 real<br/>screens") --> look{{Preview}} --> screens("<b>pod-design</b><br/>remaining<br/>screens") --> tasks("<b>pod-build</b><br/>one task<br/>plan") --> g2{{Plan}}
-        starter("<b>pod-build</b><br/>running starter<br/>and schema") --> preview
+        refs("<b>pod-design</b><br/>real<br/>references") --> direction{{Direction}} --> colors{{Colors}} --> preview("<b>pod-design</b><br/>clickable<br/>HTML preview") --> look{{Preview}} --> screens("<b>pod-design</b><br/>remaining<br/>screens") --> tasks("<b>pod-build</b><br/>one task<br/>plan") --> g2{{Plan}}
+        look --> port("<b>pod-build</b><br/>port one screen<br/>and compare") --> tasks
+        starter("<b>pod-build</b><br/>running starter<br/>and schema") --> port
         starter --> arch("<b>pod-build</b><br/>architecture<br/>and hosting") --> tasks
         flow("<b>pod-design</b><br/>user flow") --> cases("<b>pod-build</b><br/>test cases") --> tasks
     end
@@ -163,8 +165,8 @@ flowchart TB
     classDef you fill:#fde68a,stroke:#d97706,color:#451a03,font-weight:bold
     classDef done fill:#bbf7d0,stroke:#16a34a,color:#14532d
     classDef phase fill:transparent,stroke:#8b949e,stroke-dasharray:4 4
-    class discover,refs,preview,screens,tasks,starter,arch,flow,cases,back,front,whole,qa,review,target,repair work
-    class g1,direction,look,g2,g3,g4,permit you
+    class discover,refs,preview,screens,port,tasks,starter,arch,flow,cases,back,front,whole,qa,review,target,repair work
+    class g1,direction,colors,look,g2,g3,g4,permit you
     class idea,handoff,live done
     class P1,P2,P3,P4 phase
 ```
@@ -201,11 +203,16 @@ The skills are run on sample projects, and the results are published, including 
 
 | Scenario | Result |
 |---|---|
+| Build a small web app from idea to final report | About 42 minutes. Independent QA and review found defects, five were fixed and rechecked, and the pod still said "not ready" until someone tried it on a phone |
 | Fix a clear bug | 33 seconds, no questions, no documents. The earlier single-skill version took 249 seconds and 4 approvals |
 | Add a small feature | Exactly 2 approvals and 1 plan file. Independent review caught a blocker, which was fixed and rechecked |
 | Say "quality looks good" without allowing a release | Nothing pushed, nothing deployed |
 
-These are individual runs, so your times will vary. Not yet tested: clickable questions and image display in the Antigravity and Codex apps, physical phones, and a real online deployment. [Read the full results](tests/evidence/r2/README.md) (in Indonesian).
+These are individual runs, so your times will vary. Some skills have been improved since, and the full app build has not been repeated.
+
+**Not yet tested:** clickable questions and image display inside the agent apps, the current skills running in Codex, Antigravity and OpenCode, native apps on a real device, and a real online deployment.
+
+Read the [full results](tests/evidence/r2/README.md) and the [idea-to-report run](tests/evidence/r2/native-claude.md) (in Indonesian).
 
 ## Contributing
 

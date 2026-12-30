@@ -1,6 +1,6 @@
 # PLAN-R2 · checkpoint aktif
 
-> **Status:** T1–T10 selesai (uji perilaku otomatis/subagent selesai; tampilan alat tanya & gambar di Antigravity/Codex app tetap **belum teruji** oleh founder). Branch `r2-skills`, commit lokal, tanpa push atau publikasi.
+> **Status:** T1–T10 selesai (uji perilaku otomatis/subagent selesai; tampilan alat tanya & gambar di Antigravity/Codex app tetap **belum teruji** oleh founder). R2 sudah ada di `main`. Uji native di Claude Code sampai Final dan perbaikannya: [bukti](tests/evidence/r2/native-claude.md).
 > **Sesi penerus:** cocokkan centang di bagian Pekerjaan dengan `git log` dan jalankan pemeriksaan otomatis di bagian Verifikasi, lalu lanjut dari item terbuka pertama.
 
 ## startup-pod R2: enam skill, wawancara interaktif, referensi desain asli, dokumen seperlunya
@@ -195,6 +195,16 @@ Cara menampilkan: Codex app memakai gambar Markdown, dengan file lokal bila gamb
 5. Laporkan maksimal 8 baris: penyebab, perubahan, bukti, risiko. Tanpa dokumen, gate atau tim.
 
 **Deskripsi skill** — masing-masing maksimal 300 karakter, menyebut kapan dipakai dan kapan skill lain lebih tepat. `pod-fix` untuk bug, `startup-pod` untuk pekerjaan ujung ke ujung dan resume.
+
+## Revisi desain (30 Desember 2026, setelah T10)
+
+Founder belum puas dengan pencarian referensi, tampilannya dan hasil desain. `pod-design` kini mengikuti `ui-ux-design` dari `startup-skills`. Bagian ini mengganti isi `research.md` dan `craft.md` di atas serta syarat E6.
+
+- **Referensi:** 3–5 pencarian paralel (tugas, tata letak, platform), pindai 10–20 gambar kecil, dalami 3–6. Kuota 12 kandidat dan skor 1–5 dihapus.
+- **Arah:** 2–3 opsi dengan gambar asli, tautan, kelemahan dan satu rekomendasi. Keputusan 4 tetap: gambar asli memimpin. Studi HTML buatan sendiri hanya pelengkap berlabel.
+- **Layar:** bahasa visual baru dibuat di HTML/CSS/JS dalam `design/`, tanpa menunggu starter. Frontend memindahkannya ke framework dan membandingkan hasilnya. Produk dengan sistem desain tetap dibuat langsung di aplikasi.
+- **Dasar:** `ui-ux-design` tertulis memakai komponen produksi. Hasil Rally berupa HTML karena stack-nya memang tanpa framework. Uji pindah layar Schedule Rally ke React, Vite dan Tailwind: [bukti](tests/evidence/r2/design-port.md).
+- **Belum teruji:** satu sesi penuh `pod-design` versi ini, dan pemindahan ke native.
 
 ## Pekerjaan
 

@@ -21,6 +21,7 @@ Write what the next person needs to act, once. Contracts and schemas live in cod
 | `app-flow.md` | 180 |
 | `architecture.md`, hosting included | 180 |
 | `design.md` | 80 |
+| `design/handoff.md` | 60 |
 | `test-plan.md` | 100 |
 | `implementation-plan.md` | 150 |
 | Feature lane, one file for everything | 120 |
