@@ -29,6 +29,8 @@ When they have no reference, or theirs leave a gap, run three to five searches i
 - live products people use for the same task, for real behavior
 - official platform guidance, for constraints
 
+For a mobile app compare phone screens, not desktop sites, and check the Apple Human Interface Guidelines or Material Design for the target platform.
+
 Scan 10 to 20 thumbnails, then open the best three to six at a usable size. Aim for about a minute of searching. Stop when the options are clearly different.
 
 Get images in this order: the host's image search or browser, then the bundled [fetcher](../scripts/refs.mjs): `node <this skill>/scripts/refs.mjs --out <temporary folder> <page> <page> ...`, then a screenshot of the live site. The fetcher works on pages found by web search, for example `site:screensdesign.com/showcase booking`.

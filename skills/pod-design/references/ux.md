@@ -6,6 +6,7 @@ Look at how two or three good products handle the same task, then choose the sho
 
 - **Structure** — areas, navigation, how each role enters.
 - **Shared rules** — once for the whole product: loading, errors, retry, back, unsaved changes, sessions, and what happens when a slow answer arrives after the user has moved on.
+- **On mobile** — tabs, stacks and sheets, what system back does, when each permission is asked and what a refusal leaves usable, offline and return after interruption, and entry from a notification or link when the product has them.
 - **Screens and overlays** — one row each: ID, purpose, what must be visible in priority order, actions and where they lead. Add only the states that differ from the shared rules.
 - **Critical flows** — numbered steps linked to the journey ID, with the decisions, refusals and recovery that matter.
 

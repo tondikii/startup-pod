@@ -11,6 +11,9 @@ Own the stack, contracts, foundation and integration order.
 
 ## Choose
 
+- Read `design.md` and `design/handoff.md` when they exist. The starter loads the design's tokens and fonts, and adds no UI kit that restyles them.
+- Exclude `design/` from lint, type check, tests, build and packaging. It is not product code and can fail them.
+- A mobile starter also sets up navigation and safe areas, and runs on a simulator, emulator or phone. If none is available, say that it has not run on one.
 - Take the simplest architecture that meets the scope. Every extra service, library or layer needs a concrete reason from the spec.
 - Look up the latest stable versions in the official registry or release notes now, never from memory, and exclude betas and release candidates. Check that they work together by installing them. If the latest conflict, pick the newest compatible set, note it in one line, and ask the founder only if it changes cost, scope or support.
 - In an existing product keep its stack. Propose large upgrades separately.

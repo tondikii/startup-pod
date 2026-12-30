@@ -7,7 +7,9 @@ description: "Design, extend, revise or audit the UI of a web or mobile app: use
 
 Read [how to ask](references/shared/ask.md) and [approvals](references/shared/record.md) first, and [host notes](references/shared/hosts.md) before showing images. When working with others, follow [delegation rules](references/shared/team.md).
 
-Start from the approved spec, the existing UI and any assets the founder supplied. Establish who uses it, on what device, where, how often, their main decision, what a mistake costs and the character of the product. Ask at most three questions, only for gaps that change the design. If the scope itself is unclear, use [pod-discover](../pod-discover/SKILL.md).
+Start from the approved spec, the existing UI and any assets the founder supplied. Establish who uses it, on what device, where, how often, their main decision, what a mistake costs and the character of the product. Ask at most three questions, only for gaps that change the design. For a mobile product, take from the spec whether it is iOS, Android or both, and a native app or mobile web. If nothing says, that is one of the three questions, because it changes [what can be drawn](references/craft.md).
+
+If the scope itself is unclear, use [pod-discover](../pod-discover/SKILL.md).
 
 ## Pick the job
 
