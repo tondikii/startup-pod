@@ -2,85 +2,110 @@
 
 **Put a startup team in your pocket.**
 
-Six skills that turn the coding agent you already use into a product team: discovery, design, engineering, QA and release for web and mobile apps. You are the founder. You click through short decisions, and the team does the rest.
-
-## Install
-
-With **Node.js 22.20 or newer**, run this in the root of your app and pick your coding agent.
+You have the idea. Startup Pod gives the coding agent you already use the rest of the team: product, design, engineering, QA and release for web and mobile apps. You make the founder's decisions. The pod does the work and shows you proof.
 
 ```sh
 npx skills add tondikii/startup-pod --skill '*'
 ```
 
-Add `-a codex -y` (or `claude-code`, `antigravity`, `antigravity-cli`, `opencode`) to skip the prompts. Reload your agent afterwards.
+[Quick start](#quick-start) · [Why use it](#why-use-it) · [How it works](#how-it-works) · [The skills](#the-skills) · [Supported agents](#supported-agents)
 
-**Already using the single-skill version?** Run the same command. Updating the old skill alone does not bring in the five new ones.
+![Three phone screens of a debt book app: customers with their balances, one customer's history, and a form to record a new debt](assets/debt-book.png)
+
+*A debt book for a small neighborhood shop, built by the pod in a test run from a short request. It took two interview questions, a handful of approvals, about 42 minutes and US$7 of model usage. Names and amounts are sample data. [Read the full report](tests/evidence/r2/native-claude.md) (in Indonesian).*
+
+## Quick start
+
+1. **Install.** With Node.js 22.20 or newer, run the command above in your project folder, pick your agent, then reload it.
+2. **Say what you want**, in your own language:
+
+   > Use startup-pod. I want an app where barbershop customers book a slot without chatting.
+
+3. **Answer and approve.** The pod asks one question at a time and stops whenever a decision is yours.
+
+Came back later? Say `Use startup-pod. Continue.` It picks up from the status saved in your project.
+
+## Why use it
+
+- **You decide, it does the rest.** Every question has clear options, a recommendation and room for your own answer. A new product needs at most five. The rest become sensible defaults that you confirm once.
+- **You see the design before the code.** Compare directions built on real references, pick a color palette, then click through a working preview. Engineers copy the preview you approved. Have your own references? Send them and they lead.
+- **It works like a team.** Design and engineering run side by side, and backend and frontend build in parallel.
+- **Someone else checks the work.** Bugs start with a failing test. Finished features go to a separate QA that did not write the code. In the test run above, QA found a failure that the builders had missed, and it was fixed before the final report.
+- **No paperwork pile.** Documents are short, have fixed size limits and exist only when the next person needs them. A bug fix creates none.
+- **Nothing goes live by surprise.** "Looks great" is not permission to publish. Pushing, deploying and buying each need their own yes.
+
+## How it works
+
+The process fits the size of the work, so a small bug never goes through a big process.
+
+| Your request | You approve | Documents |
+|---|---|---|
+| **Bug or small change** | Nothing. One question if the right behavior is unclear | None |
+| **Feature** in an existing product | The plan, then the result | One short file |
+| **New product** | Scope, plan, working build, final result | A few short files |
+
+A new look adds two choices: the design direction and a preview of the first screens.
+
+```mermaid
+%%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"rankSpacing": 22, "nodeSpacing": 20, "padding": 8}}}%%
+flowchart LR
+    discover["Discover"] --> g1(["Scope?"])
+    g1 --> base["Starter<br/>and plan"] --> g2(["Plan?"])
+    g1 --> look["Design<br/>preview"] --> g2
+    g2 --> build["Build"] --> g3(["Works?"])
+    g3 --> ship["QA and<br/>review"] --> final(["Final?"])
+    final --> live["Release, if<br/>you allow it"]
+    classDef you fill:#2438a6,stroke:#2438a6,color:#ffffff
+    class g1,g2,g3,final you
+```
+
+*Blue steps are your decisions.*
+
+**A question looks like this**, translated from the test run:
+
+> **When a customer pays, what does the money count toward?**
+>
+> 1. **Their total debt (recommended):** just type the amount, fastest when the shop is busy.
+> 2. **One specific purchase:** you see which purchase is unpaid, but must pick it at every payment.
+> 3. **Their total, clearing the oldest first:** still fast and shows how old a debt is, but the app gets more complex.
+>
+> Reply with a number, or type your own answer.
 
 ## The skills
 
-| Skill | Use it to | Stops when |
+Start with `startup-pod` when you are unsure. It brings in the others when they are needed. You can also call one directly:
+
+| Skill | What you get | Try saying |
 |---|---|---|
-| `startup-pod` | Take an idea or a feature all the way, or resume a project | You decide on each approval |
-| `pod-discover` | Turn a rough idea into a short spec through a quick interview | You approve the scope |
-| `pod-design` | Choose a look from real references, then click through an HTML preview that engineers copy exactly | You approve the screens |
-| `pod-build` | Set up the project, plan it and build features in parallel | The feature works end to end |
-| `pod-ship` | Test and review independently, then release if you allow it | You have a clear verdict |
-| `pod-fix` | Fix a bug or make a small change, with proof | The fix is tested |
+| **`startup-pod`** | An idea or feature taken all the way, or a project resumed | *Use startup-pod. Add favorites to my recipe app.* |
+| **`pod-discover`** | A rough idea turned into a short, clear spec | *Use pod-discover. I want to help students split rent.* |
+| **`pod-design`** | Directions, palettes, a clickable preview or a UI audit | *Use pod-design. Show me directions for a barbershop booking site.* |
+| **`pod-build`** | Agreed scope planned, built and integrated | *Use pod-build. Build the scope in docs/spec.md.* |
+| **`pod-ship`** | Independent testing, a clear verdict, and release if you allow it | *Use pod-ship. Is this branch ready to release?* |
+| **`pod-fix`** | A bug fixed and proven with a test | *Use pod-fix. Search filters disappear when I go back.* |
 
-With smaller models, call a skill by name, because they may not pick one themselves: `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
+## Supported agents
 
-## Try it
-
-> Use startup-pod. I want an app where barbershop customers book a slot without chatting.
-
-> Use pod-design. Show me directions for a barbershop booking site.
-
-> Use pod-fix. Search filters disappear after I open an item and go back.
-
-## What to expect
-
-**The process fits the size of the work.**
-
-| Work | Your approvals | Documents |
+| Agent | Install without prompts, add | Call a skill |
 |---|---|---|
-| Bug or small change | None, or one question if the right behavior is unclear | None |
-| Feature in an existing product | Plan, Result | One short file |
-| New product | Scope, foundation and plan, working build, final | Short files with fixed size limits |
+| Claude Code | `-a claude-code -y` | `/startup-pod` |
+| Codex | `-a codex -y` | `$startup-pod` |
+| Antigravity | `-a antigravity -y` or `-a antigravity-cli -y` | Skill picker |
+| OpenCode | `-a opencode -y` | Ask it to load `startup-pod` |
 
-A new look adds two choices, the direction and a preview of the first screens. Publishing, deploying or buying anything always needs its own permission.
+Installation is checked on all of them. The full journey from idea to final report has been run in Claude Code only. A real deployment and native apps on a device are not tested yet. [See what was tested](tests/evidence/r2/README.md) (in Indonesian).
 
-**Questions you can click.** One question at a time with three options, a recommendation and room for your own answer. A new product needs at most five. The rest become defaults that you confirm once.
+**Good to know**
 
-**References you can see.** You compare two or three directions, each with images from design galleries and live products, source links, the trade-off and a recommendation. If you already have references, send them: the designer reads them first, tells you what it will take from them and searches only for what is missing. After the direction, you pick from three color palettes shown on the same screen, with contrast checked and one recommended.
+- **Use a capable model** for new products. Smaller models may not pick a skill on their own, so call it by name.
+- **Clickable questions and images** depend on your agent. Without them you get questions in chat, and links or saved files for images.
+- **Clickable questions in Codex** may need `default_mode_request_user_input = true` under `[features]` in `~/.codex/config.toml`.
+- **Parallel work** needs an agent that can start workers. Without one, the pod tells you and asks how to continue.
+- **Upgrading from the single-skill version?** Run the install command again to get all six.
 
-**A design that survives the build.** A new look is designed in plain HTML, CSS and JavaScript, so you can try it before the app exists. The frontend engineer ports it to your framework and compares both at the same screen sizes. Products with a design system are designed directly in the app.
+## Contributing
 
-**Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. QA checks the integrated product independently.
-
-```mermaid
-flowchart LR
-    idea([Idea]) --> discover["pod-discover"] --> g1{Scope}
-    g1 --> base["pod-build<br/>starter and plan"]
-    g1 --> look["pod-design<br/>direction and preview"]
-    base --> g2{Plan}
-    look --> g2
-    g2 --> build["pod-build<br/>features"] --> g3{Working build}
-    g3 --> ship["pod-ship<br/>QA and review"] --> final{Final}
-    final -->|separate permission| live([Release])
-    bug([Bug]) --> fix["pod-fix"] --> done([Tested fix])
-```
-
-## Depends on your agent
-
-- **Clickable questions** use your agent's own question tool. Without one, questions appear in chat, still one at a time. In Codex outside Plan mode you may need `default_mode_request_user_input = true` under `[features]` in `~/.codex/config.toml`.
-- **Images** show in agents that can draw them. A terminal gives you links and saved files instead.
-- **Parallel work** needs an agent that can start workers. Without it, the pod says so and asks how to continue.
-
-[What has been tested, and what has not](tests/evidence/r2/README.md), including [one product built from idea to final report](tests/evidence/r2/native-claude.md).
-
-## Maintain
-
-Shared guides live in `shared/` and are copied into each skill, so any skill also works when installed alone.
+Edit shared guides in `shared/`, never their copies inside each skill. Then run:
 
 ```sh
 node scripts/sync.mjs
@@ -88,7 +113,7 @@ node tests/validate.mjs
 node --test tests/refs.test.mjs
 ```
 
-Check clean installs with the path to the Skills CLI entry file and a new folder outside this repository.
+To check clean installs, pass the Skills CLI entry file and a new folder outside this repository:
 
 ```text
 node tests/install.mjs <path-to-cli.mjs> <new-folder-outside-repo>
