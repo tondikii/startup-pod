@@ -1,0 +1,5 @@
+Request initialize
+WARNING: failed to clean up stale arg0 temp dirs: Access is denied. (os error 5)
+WARNING: proceeding, even though we could not create PATH aliases: Access is denied. (os error 5) at path "C:\\Users\\Engineer\\.codex\\tmp\\arg0-windows\\codex-arg0d047Qv"
+Error: failed to initialize sqlite state runtime under C:\Users\Engineer\.codex: failed to initialize state runtime at C:\Users\Engineer\.codex: failed to open state DB at C:\Users\Engineer\.codex\state_5.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file
+app-server exited (1)

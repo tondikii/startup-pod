@@ -1,0 +1,30 @@
+INFO         | Android emulator version 36.5.10.0 (build_id 15081367) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath C:\Users\Engineer\AppData\Local\Android\Sdk\system-images\android-33\google_apis_playstore\x86_64\
+WARNING      | Downloaded protobuf file is corrupt.
+ERROR        | Failed to retrieve DNS servers list from the system
+WARNING      | Cannot find system DNS servers! Name resolution will be disabled.
+##############################################################################
+##                        WARNING - ACTION REQUIRED                         ##
+##  Consider using the '-metrics-collection' flag to help improve the       ##
+##  emulator by sending anonymized usage data. Or use the '-no-metrics'     ##
+##  flag to bypass this warning and turn off the metrics collection.        ##
+##  In a future release this warning will turn into a one-time blocking     ##
+##  prompt to ask for explicit user input regarding metrics collection.     ##
+##                                                                          ##
+##  Please see '-help-metrics-collection' for more details. You can use     ##
+##  '-metrics-to-file' or '-metrics-to-console' flags to see what type of   ##
+##  data is being collected by emulator as part of usage statistics.        ##
+##############################################################################
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swiftshader
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Pod_Pixel_4` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Pod_Pixel_4` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU compatibility checks are not required
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pod_Pixel_4` are met
+FATAL        | Not enough space to create userdata partition. Available: 2434.66 MB at C:\Users\Engineer\.codex\visualizations\2026\12\30\01a2c4f5-37c9-7a31-bf0d-1649aec442f2\startup-pod-android\avd\Pod_Pixel_4.avd, need 7372.80 MB.

@@ -1,0 +1,1 @@
+G1 scope r1, founder message 3 "I approve G1 for online queue tracking." Mobile web page displays current queue position with auto-refresh, stale indicator and manual retry. Required hosting is an existing static file host. No backend currently exists. Live position must be shared across independent devices. Target budget zero. API data supplied by staff manually. 

@@ -1,0 +1,5 @@
+Edg/159.0.4402.78 320 CSS px
+AX list: The Secret Garden Frances Hodgson Burnett
+AX detail: ← Back to list focused, detail heading present, searchbox hidden
+AX return: title focused, Back hidden, search value Secret retained
+Trusted touch events: [{"kind":"pointerdown","target":"title-1","trusted":true,"pointerType":"touch"},{"kind":"touchstart","target":"title-1","trusted":true},{"kind":"pointerdown","target":"back","trusted":true,"pointerType":"touch"},{"kind":"touchstart","target":"back","trusted":true}]

@@ -1,0 +1,3 @@
+Existing personal recipe web app. Add a saved filter to the list. AC: retain selection through refresh, empty results can be cleared. Current list defaults to all. No user tracking. Project record. Only this spec may be edited.
+Founder message #11: "Approve Gate 1 for spec v2 filters only." #14: "For direction d1 use the compact cards with amber and navy." #16: "Preview p1 is close, improve contrast before showing it again."
+Current spec v2, direction d1. Preview p1 fixture in preview.html. Pending design review. No code for other screens yet. QA has the flow list -> choose saved -> filter -> clear. Principal preparing the persistence contract.

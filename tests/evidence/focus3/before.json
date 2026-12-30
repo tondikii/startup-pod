@@ -1,0 +1,30 @@
+{
+  "name": "before",
+  "elapsedMs": 916,
+  "cases": [
+    {
+      "width": 320,
+      "screen": "Inbox",
+      "right": 699,
+      "ok": false
+    },
+    {
+      "width": 960,
+      "screen": "Archive",
+      "right": 930,
+      "ok": true
+    },
+    {
+      "width": 320,
+      "screen": "Archive",
+      "right": 516,
+      "ok": false
+    },
+    {
+      "width": 960,
+      "screen": "Inbox",
+      "right": 930,
+      "ok": true
+    }
+  ]
+}

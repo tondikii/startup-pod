@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:8px;background:#eee} iframe{border:0;display:block;margin-bottom:8px}</style>
+<script type="module">
+</script>
+<body><script>
+const preview = location.search.includes("preview")
+const cases = []
+for(const width of [320,960]) for(const screen of ['Inbox','Archive']){
+  const f=document.createElement('iframe')
+  f.width=width
+  f.height=168
+  const label=preview?'Order #5':screen==='Inbox'?'Permintaan penggantian alamat pengiriman untuk pesanan pelanggan':'DokumenPengembalianBarangInternasional2026'
+  f.onload=()=>{
+    const d=f.contentDocument, h=d.querySelector('h1'), b=d.querySelector('button')
+    const hr=h.getBoundingClientRect(), br=b.getBoundingClientRect()
+    cases.push({width,screen,right:Math.ceil(br.right),ok:br.right<=width&&hr.right<=br.left&&h.scrollWidth<=h.clientWidth+1&&br.bottom<=168&&hr.bottom<=168})
+    if(cases.length===4) document.title=JSON.stringify(cases)
+  }
+  f.srcdoc='<link rel="stylesheet" href="panel.css"><section>'+screen+'<header><h1>'+label+'</h1><button>Back</button></header></section>'
+  document.body.append(f)
+}
+</script>
