@@ -1,6 +1,6 @@
 ---
 name: pod-design
-description: "Design, extend, revise or audit the UI of a web or mobile app: user flow, two or three directions with real reference images, color palettes, then a clickable HTML preview engineers can copy exactly. Use for a new look, a redesign, screen flows or design inspiration. For a UI bug use pod-fix."
+description: "Use whenever someone asks for design inspiration, references, a new look, a redesign, screen flows or a UI audit for a web or mobile app, before answering from memory. Gives directions with real reference images, palettes and a clickable HTML preview engineers copy. For a UI bug use pod-fix."
 ---
 
 # Design the experience
