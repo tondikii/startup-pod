@@ -10,10 +10,6 @@ npx skills add tondikii/startup-pod --skill '*'
 
 [Quick start](#quick-start) · [Why use it](#why-use-it) · [How it works](#how-it-works) · [The skills](#the-skills) · [Supported agents](#supported-agents)
 
-![Three phone screens of a debt book app: customers with their balances, one customer's history, and a form to record a new debt](assets/debt-book.png)
-
-*A debt book for a small neighborhood shop, built by the pod in a test run from a short request. It took two interview questions, a handful of approvals, about 42 minutes and US$7 of model usage. Names and amounts are sample data. [Read the full report](tests/evidence/r2/native-claude.md) (in Indonesian).*
-
 ## Quick start
 
 1. **Install.** With Node.js 22.20 or newer, run the command above in your project folder, pick your agent, then reload it.
@@ -30,7 +26,7 @@ Came back later? Say `Use startup-pod. Continue.` It picks up from the status sa
 - **You decide, it does the rest.** Every question has clear options, a recommendation and room for your own answer. A new product needs at most five. The rest become sensible defaults that you confirm once.
 - **You see the design before the code.** Compare directions built on real references, pick a color palette, then click through a working preview. Engineers copy the preview you approved. Have your own references? Send them and they lead.
 - **It works like a team.** Design and engineering run side by side, and backend and frontend build in parallel.
-- **Someone else checks the work.** Bugs start with a failing test. Finished features go to a separate QA that did not write the code. In the test run above, QA found a failure that the builders had missed, and it was fixed before the final report.
+- **Someone else checks the work.** Bugs start with a failing test. Finished features go to a separate QA that did not write the code. In [a full test run](tests/evidence/r2/native-claude.md), QA found a failure that the builders had missed, and it was fixed before the final report.
 - **No paperwork pile.** Documents are short, have fixed size limits and exist only when the next person needs them. A bug fix creates none.
 - **Nothing goes live by surprise.** "Looks great" is not permission to publish. Pushing, deploying and buying each need their own yes.
 
@@ -80,7 +76,7 @@ flowchart TB
 
 *Blue steps are your decisions. Say no and the pod revises only that part, then asks again. Direction, colors and preview are skipped when your product already has a design system.*
 
-**A question looks like this**, translated from the test run:
+**A question looks like this**, translated from that test run:
 
 > **When a customer pays, what does the money count toward?**
 >
