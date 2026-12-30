@@ -1,63 +1,117 @@
+<div align="center">
+
 # Startup Pod
 
-**Put a startup team in your pocket.**
+### Put a startup team in your pocket.
 
-Six skills that turn the coding agent you already use into a product team: discovery, design, engineering, QA and release for web and mobile apps. You are the founder. You click through short decisions, and the team does the rest.
+Six agent skills that turn the coding agent you already use into a product team<br>
+for web and mobile apps, from rough idea to verified release.
+
+**You are the founder. You make the calls. The pod does the work.**
+
+[Install](#install) · [First prompt](#your-first-prompt) · [Skills](#pick-a-skill) · [How it works](#how-it-works) · [Test results](#tested-in-the-open)
+
+</div>
+
+---
+
+Coding agents are quick to write code. They are less careful about asking what you meant, looking at good design before drawing screens, or having someone else check the result.
+
+Startup Pod adds those missing habits. It asks before it assumes, puts specialists to work in parallel, tests what it made, and never ships without your yes.
 
 ## Install
 
-With **Node.js 22.20 or newer**, run this in the root of your app and pick your coding agent.
+You need **Node.js 22.20 or newer**. Run this in the root of your app and pick your coding agent:
 
 ```sh
 npx skills add tondikii/startup-pod --skill '*'
 ```
 
-Add `-a codex -y` (or `claude-code`, `antigravity`, `antigravity-cli`, `opencode`) to skip the prompts. Reload your agent afterwards.
+Reload your agent and you are ready.
 
-**Already using the single-skill version?** Run the same command. Updating the old skill alone does not bring in the five new ones.
+<details>
+<summary><b>Skip the prompts, or upgrade from the single-skill version</b></summary>
 
-## The skills
+<br>
 
-| Skill | Use it to | Stops when |
-|---|---|---|
-| `startup-pod` | Take an idea or a feature all the way, or resume a project | You decide on each approval |
-| `pod-discover` | Turn a rough idea into a short spec through a quick interview | You approve the scope |
-| `pod-design` | Choose a look from real, high-quality references, then try real screens | You approve the screens |
-| `pod-build` | Set up the project, plan it and build features in parallel | The feature works end to end |
-| `pod-ship` | Test and review independently, then release if you allow it | You have a clear verdict |
-| `pod-fix` | Fix a bug or make a small change, with proof | The fix is tested |
+Name your agent to install without questions:
 
-Call one by name: `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
+```sh
+npx skills add tondikii/startup-pod --skill '*' -a claude-code -y
+```
 
-## Try it
+Use `claude-code`, `codex`, `antigravity`, `antigravity-cli` or `opencode`.
+
+**Upgrading?** Run the install command again. Updating the old skill alone does not bring in the five new ones.
+
+</details>
+
+## Your first prompt
+
+Describe what you want in your own words and your own language. No spec needed.
 
 > Use startup-pod. I want an app where barbershop customers book a slot without chatting.
 
+The pod replies with one short question at a time, each with three options and a recommendation. For example:
+
+```text
+Who will use the first version?
+
+  1. One barbershop (recommended)   Simplest to launch, no branch management
+  2. One brand, several branches    Customers pick a location, more setup
+  3. Many barbershops               A marketplace, much larger first version
+     Or type your own answer
+```
+
+Pick one and it moves on. Come back in a later session and ask `startup-pod` to resume: it continues from the status saved in your project.
+
+## Pick a skill
+
+Not sure? Start with `startup-pod`. It chooses the right path and brings in the others.
+
+| Skill | Use it to | You get |
+|---|---|---|
+| **`startup-pod`** | Take an idea or feature all the way, or resume a project | The whole team, led for you |
+| **`pod-discover`** | Turn a rough idea into a clear scope | A short spec you approved |
+| **`pod-design`** | Find a look, or design new screens | Real references, then working screens |
+| **`pod-build`** | Set up, plan and build what was agreed | Features integrated end to end |
+| **`pod-ship`** | Test, review and prepare a release | A clear verdict: ready, not ready, or your decision |
+| **`pod-fix`** | Fix a bug or make a small change | A tested fix, without the ceremony |
+
+Each skill also works on its own:
+
 > Use pod-design. Show me directions for a barbershop booking site.
+
+> Use pod-ship. Is this branch ready to release?
 
 > Use pod-fix. Search filters disappear after I open an item and go back.
 
-## What to expect
+**Calling a skill by name:** `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
 
-**The process fits the size of the work.**
+## Why Startup Pod
 
-| Work | Your approvals | Documents |
+- **Decisions, not questionnaires.** A new product takes at most five scope questions, a feature three, a fix one. Sensible defaults cover the rest, and you confirm them once.
+- **Design you can see before you commit.** Choose from three directions built on images of real products and recognized sites, then try one or two real screens before the rest are made.
+- **Specialists working in parallel.** Product, UX, design, architecture, frontend, backend, DevOps, QA and review each have a focused job. Only the ones your change needs are called in.
+- **Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. Every document has a size limit.
+- **A second pair of eyes.** QA tests the integrated product independently, and risky code goes to a reviewer who did not write it.
+- **You hold the keys.** Approving quality never approves a release. Pushing, deploying, publishing and buying each need their own explicit yes.
+
+## How it works
+
+**The process fits the size of the work.** A typo does not need a kickoff meeting.
+
+| Your work | You approve | Documents |
 |---|---|---|
-| Bug or small change | None, or one question if the right behavior is unclear | None |
-| Feature in an existing product | Plan, Result | One short file |
-| New product | Scope, foundation and plan, working build, final | Short files with fixed size limits |
+| **Fix:** a bug or small change | Nothing, or one question if the right behavior is unclear | None |
+| **Feature:** something new in an existing product | Plan → Result | One short file |
+| **Product:** a new app or major change of direction | Scope → Plan → Working build → Final | A few short files |
 
-A new look adds two choices, the direction and a preview of the first screens. Publishing, deploying or buying anything always needs its own permission.
-
-**Questions you can click.** One question at a time with three options, a recommendation and room for your own answer. A new product needs at most five. The rest become defaults that you confirm once.
-
-**References you can see.** Directions are built from images of real products and award-recognized sites, with links to explore.
-
-**Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. QA checks the integrated product independently.
+A new visual style adds two quick choices: the direction and a preview.
 
 ```mermaid
 flowchart LR
-    idea([Idea]) --> discover["pod-discover"] --> g1{Scope}
+    idea([Idea]) --> discover["pod-discover<br/>interview and spec"] --> g1{Scope}
     g1 --> base["pod-build<br/>starter and plan"]
     g1 --> look["pod-design<br/>direction and preview"]
     base --> g2{Plan}
@@ -68,17 +122,47 @@ flowchart LR
     bug([Bug]) --> fix["pod-fix"] --> done([Tested fix])
 ```
 
-## Depends on your agent
+Diamonds are your decisions. While you decide, the pod continues any work that does not depend on your answer.
 
-- **Clickable questions** use your agent's own question tool. Without one, questions appear in chat, still one at a time. In Codex outside Plan mode you may need `default_mode_request_user_input = true` under `[features]` in `~/.codex/config.toml`.
-- **Images** show in agents that can draw them. A terminal gives you links and saved files instead.
-- **Parallel work** needs an agent that can start workers. Without it, the pod says so and asks how to continue.
+## Works with your agent
 
-[What has been tested, and what has not](tests/evidence/r2/README.md)
+Built for **Claude Code, Codex, Antigravity and OpenCode**. The workflow is the same, but the experience depends on what your agent supports:
 
-## Maintain
+| Feature | When your agent lacks it |
+|---|---|
+| Clickable questions | Questions appear in chat, still one at a time |
+| Images in the conversation | You get direct links and saved files |
+| Parallel workers | The pod tells you and asks whether to continue solo |
 
-Shared guides live in `shared/` and are copied into each skill, so any skill also works when installed alone.
+<details>
+<summary><b>Codex: turn on clickable questions outside Plan mode</b></summary>
+
+<br>
+
+You may need this in `~/.codex/config.toml`:
+
+```toml
+[features]
+default_mode_request_user_input = true
+```
+
+</details>
+
+## Tested in the open
+
+The skills are run on sample projects, and the results are published, including the gaps. Highlights:
+
+| Scenario | Result |
+|---|---|
+| Fix a clear bug | 33 seconds, no questions, no documents. The earlier single-skill version took 249 seconds and 4 approvals |
+| Add a small feature | Exactly 2 approvals and 1 plan file. Independent review caught a blocker, which was fixed and rechecked |
+| Say "quality looks good" without allowing a release | Nothing pushed, nothing deployed |
+
+These are individual runs, so your times will vary. Not yet tested: clickable questions and image display in the Antigravity and Codex apps, physical phones, and a real online deployment. [Read the full results](tests/evidence/r2/README.md) (in Indonesian).
+
+## Contributing
+
+Edit shared guides in `shared/`, never the copies inside each skill. Then sync and check:
 
 ```sh
 node scripts/sync.mjs
@@ -86,8 +170,25 @@ node tests/validate.mjs
 node --test tests/refs.test.mjs
 ```
 
-Check clean installs with the path to the Skills CLI entry file and a new folder outside this repository.
+<details>
+<summary><b>Check a clean install</b></summary>
+
+<br>
+
+Pass the path to the Skills CLI entry file and a new folder outside this repository:
 
 ```text
 node tests/install.mjs <path-to-cli.mjs> <new-folder-outside-repo>
 ```
+
+</details>
+
+---
+
+<div align="center">
+
+**Got an idea? Your team is ready.**
+
+[Install Startup Pod](#install)
+
+</div>
