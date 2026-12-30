@@ -1,6 +1,6 @@
 ---
 name: pod-design
-description: "Design, extend, revise or audit the UI of a web or mobile app: user flow, two or three directions with real reference images, then a clickable HTML preview engineers can copy exactly. Use for a new look, a redesign, screen flows or design inspiration. For a UI bug use pod-fix."
+description: "Design, extend, revise or audit the UI of a web or mobile app: user flow, two or three directions with real reference images, color palettes, then a clickable HTML preview engineers can copy exactly. Use for a new look, a redesign, screen flows or design inspiration. For a UI bug use pod-fix."
 ---
 
 # Design the experience
@@ -12,7 +12,7 @@ Start from the approved spec, the existing UI and any assets the founder supplie
 ## Pick the job
 
 - **New look or redesign** — follow the order below.
-- **Existing design system** — reuse it and skip Direction and Preview. A control or state added to an existing screen needs only words in the plan. A whole new screen or flow is built inside the app on fixture data and shown with the plan. No separate HTML.
+- **Existing design system** — reuse it and skip Direction, Colors and Preview. A control or state added to an existing screen needs only words in the plan. A whole new screen or flow is built inside the app on fixture data and shown with the plan. No separate HTML.
 - **Revision** — change only what was asked. Decide whether the feedback concerns one spot, a shared style, the flow, the contract or a business rule, then update the affected screens and leave the rest.
 - **Audit** — reproduce the current behavior first. List each finding as blocked task, friction or preference, with screen size, steps, evidence and correction. Change nothing unless asked.
 - **Research only** — stop after the recommendation.
@@ -21,9 +21,10 @@ Start from the approved spec, the existing UI and any assets the founder supplie
 
 1. **Ask, then two tracks.** For an open look, first ask whether the founder has [references or an idea](references/research.md) of it, unless they already said. One worker maps the [flow](references/ux.md) right away. Another reads their references and gathers more for what is missing. Neither worker waits for the other.
 2. **Direction.** Show two or three different directions with images, sources and one recommendation, or one direction when the founder's references already settle it. Stop there for screens. Flow, test planning and the starter continue.
-3. **Preview.** Build one to three representative screens as a clickable HTML, CSS and JavaScript preview following [craft](references/craft.md). It does not wait for the starter. Show it early and ask Yes or No. On No, revise only what the answer concerns.
-4. **Expand.** After Yes, design the remaining screens and states the same way and inspect them all.
-5. **Hand over.** Give the frontend engineer what [craft](references/craft.md) lists, answer their questions, and compare the ported screens with yours.
+3. **Colors.** Once the direction is chosen, offer three [color palettes](references/palette.md) on the same screen, with one recommended, unless the colors are already settled.
+4. **Preview.** Build one to three representative screens as a clickable HTML, CSS and JavaScript preview following [craft](references/craft.md). It does not wait for the starter. Show it early and ask Yes or No. On No, revise only what the answer concerns.
+5. **Expand.** After Yes, design the remaining screens and states the same way and inspect them all.
+6. **Hand over.** Give the frontend engineer what [craft](references/craft.md) lists, answer their questions, and compare the ported screens with yours.
 
 Tell the founder how to open the screens and what is still simulated. Product code belongs to [pod-build](../pod-build/SKILL.md).
 

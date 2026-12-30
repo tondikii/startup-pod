@@ -35,7 +35,7 @@ If one is not installed, stop at that step and give the command `npx skills add 
 2. Start these together the moment G1 is approved:
    - pod-build foundation: running starter and schema first, then architecture and hosting
    - pod-design flow. When it is ready, pod-build's test planning starts
-   - pod-design references, then **Direction**, **Preview** in HTML, then the remaining screens. With the starter running, the frontend engineer ports one approved screen to prove the match
+   - pod-design references, then **Direction**, colors, **Preview** in HTML, then the remaining screens. With the starter running, the frontend engineer ports one approved screen to prove the match
 3. Reconcile flow, contracts, screens and test cases, finish the task plan, then **G2**.
 4. pod-build implementation, integrated feature by feature, then **G3**.
 5. pod-ship, then **Final**. Release only under a separate yes for the exact candidate, target and action.

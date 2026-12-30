@@ -51,7 +51,7 @@ A new look adds two choices, the direction and a preview of the first screens. P
 
 **Questions you can click.** One question at a time with three options, a recommendation and room for your own answer. A new product needs at most five. The rest become defaults that you confirm once.
 
-**References you can see.** You compare two or three directions, each with images from design galleries and live products, source links, the trade-off and a recommendation. If you already have references, send them: the designer reads them first, tells you what it will take from them and searches only for what is missing.
+**References you can see.** You compare two or three directions, each with images from design galleries and live products, source links, the trade-off and a recommendation. If you already have references, send them: the designer reads them first, tells you what it will take from them and searches only for what is missing. After the direction, you pick from three color palettes shown on the same screen, with contrast checked and one recommended.
 
 **A design that survives the build.** A new look is designed in plain HTML, CSS and JavaScript, so you can try it before the app exists. The frontend engineer ports it to your framework and compares both at the same screen sizes. Products with a design system are designed directly in the app.
 
