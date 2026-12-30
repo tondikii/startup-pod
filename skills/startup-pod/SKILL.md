@@ -27,7 +27,7 @@ If one is not installed, stop at that step and give the command `npx skills add 
 
 **Fix** — hand over to pod-fix. No other file, role or approval.
 
-**Feature** — inspect the product, settle scope with at most three questions, and write one file of at most 120 lines with scope, acceptance, contract changes, tasks and test cases. Describe an addition to an existing screen in words. Use pod-design before the plan only when a whole new screen or flow has to be seen first, built inside the app, never as a separate mockup file. Ask for **Plan**. Build, run the independent checks, ask for **Result**.
+**Feature** — inspect the product, settle scope with at most three questions, and write one file of at most 120 lines with scope, acceptance, contract changes, tasks and test cases. Describe an addition to an existing screen in words. Use pod-design before the plan only when a whole new screen or flow has to be seen first, built inside the app when it has a design system. Ask for **Plan**. Build, run the independent checks, ask for **Result**.
 
 **Product**
 
@@ -35,7 +35,7 @@ If one is not installed, stop at that step and give the command `npx skills add 
 2. Start these together the moment G1 is approved:
    - pod-build foundation: running starter and schema first, then architecture and hosting
    - pod-design flow. When it is ready, pod-build's test planning starts
-   - pod-design references, then **Direction**. With the starter running, **Preview**, then the remaining screens
+   - pod-design references, then **Direction**, colors, **Preview** in HTML, then the remaining screens. With the starter running, the frontend engineer ports one approved screen to prove the match
 3. Reconcile flow, contracts, screens and test cases, finish the task plan, then **G2**.
 4. pod-build implementation, integrated feature by feature, then **G3**.
 5. pod-ship, then **Final**. Release only under a separate yes for the exact candidate, target and action.

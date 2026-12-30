@@ -7,6 +7,7 @@ Use the [template](../templates/implementation-plan.md), at most 150 lines, from
 - Group by outcomes that can be proven separately. For a single outcome, list assignments directly. No milestone checkboxes, percentages or summaries.
 - An assignment has one owner, one testable result, its files, what it needs to **start** and what it needs to be **verified**, and one check command.
 - One checkbox per result that could pass while its neighbor still fails. Stable ID, behavior, proof. Join mechanical steps. Split when a part would unblock someone sooner.
+- A new look gets a box per ported screen group, proven by comparison with `design/shots/`, and on mobile a box for the check on a device.
 - Name one owner for each integration. Fixture checks and real integration checks are separate boxes.
 
 ## Before approval

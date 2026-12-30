@@ -3,7 +3,7 @@
 {Status block}
 
 Goal: {observable result, journey and criteria IDs}. Not included: {exclusions}.
-Shared: {contract, schema and standards links, fixtures, test environment}
+Shared: {contract, schema, standards and design handoff links, fixtures, test environment}
 
 <!-- Repeat per outcome. For a single outcome remove this heading level. -->
 
