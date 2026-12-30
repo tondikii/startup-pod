@@ -93,3 +93,7 @@ Check clean installs with the path to the Skills CLI entry file and a new folder
 ```text
 node tests/install.mjs <path-to-cli.mjs> <new-folder-outside-repo>
 ```
+
+## License
+
+[MIT](LICENSE)
