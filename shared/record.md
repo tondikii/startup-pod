@@ -32,12 +32,12 @@ After a change, reopen only the approval it touches: scope goes to G1, agreed UX
 Keep one block of at most 12 lines at the top of the active document: the spec first, then the plan once it exists, leaving a one-line pointer behind. Only the main agent writes it. The Fix lane needs one only when work stops unfinished.
 
     Lane and phase · waiting for · next permitted action
-    Approved: object, short content hash, founder's words, date
+    Approved: object, commit or hash without this block, founder's words, date
     Not permitted yet
     Last evidence: command, result, revision
     Blocked: cause, who or what clears it
 
-Update it at each approval, blocker, contract change and handoff. Leave out secrets, transcripts and history. Never store project state inside an installed skill.
+**Before asking for an approval or choice, write it under "waiting for"** with links to what you show, so a new session can ask it again. Also update at each answer, blocker, contract change and handoff. Leave out secrets, transcripts and history. Never store project state inside an installed skill.
 
 ## Resume
 

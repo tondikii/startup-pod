@@ -1,6 +1,6 @@
 ---
 name: startup-pod
-description: "Lead a web or mobile product from rough idea to verified release with a team of specialist agents and clear founder approvals. Use for a new app, a new feature end to end, or to resume a pod project. For a single bug or small tweak use pod-fix."
+description: "Use whenever someone asks to build, make or start an app, website or product, even a small one, to add a feature end to end, or to resume a pod project. Leads specialist agents from idea to verified release with clear founder approvals. For one bug or small tweak use pod-fix."
 ---
 
 # Startup Pod

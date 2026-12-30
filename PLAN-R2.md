@@ -1,6 +1,6 @@
 # PLAN-R2 · checkpoint aktif
 
-> **Status:** T1–T10 selesai (uji perilaku otomatis/subagent selesai; tampilan alat tanya & gambar di Antigravity/Codex app tetap **belum teruji** oleh founder). Branch `r2-skills`, commit lokal, tanpa push atau publikasi.
+> **Status:** T1–T10 selesai (uji perilaku otomatis/subagent selesai; tampilan alat tanya & gambar di Antigravity/Codex app tetap **belum teruji** oleh founder). R2 sudah ada di `main`. Uji native di Claude Code sampai Final dan perbaikannya: [bukti](tests/evidence/r2/native-claude.md).
 > **Sesi penerus:** cocokkan centang di bagian Pekerjaan dengan `git log` dan jalankan pemeriksaan otomatis di bagian Verifikasi, lalu lanjut dari item terbuka pertama.
 
 ## startup-pod R2: enam skill, wawancara interaktif, referensi desain asli, dokumen seperlunya

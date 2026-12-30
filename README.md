@@ -27,7 +27,7 @@ Add `-a codex -y` (or `claude-code`, `antigravity`, `antigravity-cli`, `opencode
 | `pod-ship` | Test and review independently, then release if you allow it | You have a clear verdict |
 | `pod-fix` | Fix a bug or make a small change, with proof | The fix is tested |
 
-Call one by name: `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
+With smaller models, call a skill by name, because they may not pick one themselves: `/pod-fix` in Claude Code, `$pod-fix` in Codex, the skill picker in Antigravity, or ask OpenCode to load it.
 
 ## Try it
 
@@ -76,7 +76,7 @@ flowchart LR
 - **Images** show in agents that can draw them. A terminal gives you links and saved files instead.
 - **Parallel work** needs an agent that can start workers. Without it, the pod says so and asks how to continue.
 
-[What has been tested, and what has not](tests/evidence/r2/README.md)
+[What has been tested, and what has not](tests/evidence/r2/README.md), including [one product built from idea to final report](tests/evidence/r2/native-claude.md).
 
 ## Maintain
 
