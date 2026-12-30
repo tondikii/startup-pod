@@ -24,4 +24,6 @@ For a feature in an existing product, skip setup and hosting and keep plan, cont
 
 Start [backend](roles/backend.md) and [frontend](roles/frontend.md) work together, feature by feature, following the [build loop](references/build.md). Use several workers of one specialty when modules are independent, and only one side when only one is affected. Integrate each feature as soon as both sides are ready.
 
+**Keep the plan live.** Only you tick it, and the founder follows it. On every report, before anything else, tick each item whose proof arrived and update the status block. Give a worker one feature or a few items at a time, so results arrive while others still build. Never save the ticks for the end.
+
 Finish with one combined run on a single revision. For a product show the working journey and ask for G3. For a feature go straight to [pod-ship](../pod-ship/SKILL.md) for the independent checks behind Result.
