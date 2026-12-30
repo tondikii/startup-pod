@@ -8,7 +8,9 @@ List the supplied links, images, brand, product screenshots, tokens and existing
 
 ## Founder's references
 
-They lead. References may be images in the chat, files, links, an app or site name, a design file or a description in words.
+**Ask before searching** when the founder has not already given references or described the look, and the direction is open: "Do you have design references, or an idea of how it should look?" The options are: I will send references; I will describe it; no, find some for me. Hold the search until they answer; the flow work goes on. Ask once. A description in words shapes the search terms and the choice.
+
+Their references lead. They may be images in the chat, files, links, an app or site name, a design file or a description in words.
 
 1. **Open every one before anything else.** A title or URL is not the design. If one cannot be opened, say which and ask for a screenshot.
 2. **Read each for** layout and order of importance, type, color, spacing, density, shapes, components and states. Note what a still image cannot show.
@@ -21,7 +23,7 @@ If their references settle the direction, do not search: show one direction buil
 
 ## Search quickly
 
-With no reference, or a gap in the founder's, run three to five searches in parallel, by **task**, by **layout** and by **platform**, in English as well as the founder's language:
+When they have no reference, or theirs leave a gap, run three to five searches in parallel, by **task**, by **layout** and by **platform**, in English as well as the founder's language:
 
 - galleries such as Dribbble, Behance and Pinterest for composition and mood
 - live products people use for the same task, for real behavior

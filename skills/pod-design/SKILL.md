@@ -19,7 +19,7 @@ Start from the approved spec, the existing UI and any assets the founder supplie
 
 ## Order of work
 
-1. **Two tracks at once.** One worker maps the [flow](references/ux.md). Another reads the founder's references, if any, and gathers [visual references](references/research.md) for what is missing. Neither waits for the other.
+1. **Ask, then two tracks.** For an open look, first ask whether the founder has [references or an idea](references/research.md) of it, unless they already said. One worker maps the [flow](references/ux.md) right away. Another reads their references and gathers more for what is missing. Neither worker waits for the other.
 2. **Direction.** Show two or three different directions with images, sources and one recommendation, or one direction when the founder's references already settle it. Stop there for screens. Flow, test planning and the starter continue.
 3. **Preview.** Build one to three representative screens as a clickable HTML, CSS and JavaScript preview following [craft](references/craft.md). It does not wait for the starter. Show it early and ask Yes or No. On No, revise only what the answer concerns.
 4. **Expand.** After Yes, design the remaining screens and states the same way and inspect them all.
