@@ -1,14 +1,57 @@
 # Startup Pod
 
-**Put a startup team in your pocket.**
+**Run your own startup. The team comes with the install.**
 
-You have the idea. Startup Pod gives the coding agent you already use the rest of the team: product, design, engineering, QA and release for web and mobile apps. You make the founder's decisions. The pod does the work and shows you proof.
+You are the founder. You bring the idea, make the calls and approve the work. A product manager, designers, a lead engineer, frontend and backend engineers and QA take it from there, inside the coding agent you already use.
 
 ```sh
 npx skills add tondikii/startup-pod --skill '*'
 ```
 
-[Quick start](#quick-start) · [Why use it](#why-use-it) · [How it works](#how-it-works) · [The skills](#the-skills) · [Supported agents](#supported-agents)
+[Meet your team](#meet-your-team) · [Your life as the founder](#your-life-as-the-founder) · [Why it works](#why-it-works) · [Quick start](#quick-start) · [How it works](#how-it-works) · [The skills](#the-skills)
+
+## Meet your team
+
+| | Role | What they do for you |
+|---|---|---|
+| 👑 | **You, the founder** | Set the vision, choose the look, approve the work |
+| 🧭 | **Team lead** | Your one contact. Runs the team and brings you only the decisions that matter |
+| 📋 | **Product manager** | Challenges your idea and turns it into a clear first version |
+| 🗺️ | **UX designer** | Maps every screen and the shortest path through your app |
+| 🎨 | **UI designer** | Brings real references, colors and a preview you can click |
+| 🏗️ | **Lead engineer** | Chooses the stack, sets up the project and plans the build |
+| 💻 | **Frontend engineer** | Turns the design you approved into the real app |
+| ⚙️ | **Backend engineer** | Builds the data, business rules and access control |
+| ☁️ | **DevOps engineer** | Finds the right hosting, with the monthly cost, and prepares the release |
+| 🔍 | **QA engineer** | Tries to break the product before your users do |
+| 🧐 | **Code reviewer** | Reads risky code with fresh eyes |
+
+They are AI roles, each with its own job and working rules. Only the people a job needs show up: a small bug gets one engineer, a new product gets the team.
+
+## Your life as the founder
+
+1. **You pitch the idea.** One or two sentences are enough.
+2. **Your PM interviews you.** One question at a time, at most five for a new product, each with options and a recommendation.
+3. **Your designers show you directions.** Pick one, pick the colors, then click through the preview.
+4. **Your engineers build it.** Frontend and backend work side by side while you follow the progress.
+5. **QA goes after it.** What breaks is repaired and tested again.
+6. **You make the final call.** Nothing is released until you say so.
+
+A question from your PM looks like this:
+
+> **When a customer pays, what does the money count toward?**
+>
+> 1. **Their total debt (recommended):** just type the amount, fastest when the shop is busy.
+> 2. **One specific purchase:** you see which purchase is unpaid, but must pick it at every payment.
+> 3. **Their total, clearing the oldest first:** still fast and shows how old a debt is, but the app gets more complex.
+
+## Why it works
+
+- **You lead, not babysit.** Questions come with a recommendation, and the small stuff becomes sensible defaults that you confirm once.
+- **You see it before it is built.** Engineers copy the preview you approved. Have your own references? Send them and they lead.
+- **The people who build it are not the ones who judge it.** In [a full test run](tests/evidence/r2/native-claude.md), QA found a failure that the builders had missed, and it was fixed before the final report.
+- **No paperwork pile.** Documents are short and exist only when a teammate needs them. A bug fix creates none.
+- **Nothing goes live by surprise.** "Looks great" is not permission to publish. Pushing, deploying and buying each need their own yes.
 
 ## Quick start
 
@@ -17,18 +60,9 @@ npx skills add tondikii/startup-pod --skill '*'
 
    > Use startup-pod. I want an app where barbershop customers book a slot without chatting.
 
-3. **Answer and approve.** The pod asks one question at a time and stops whenever a decision is yours.
+3. **Lead.** Answer, choose and approve. Your team stops whenever a decision is yours.
 
-Came back later? Say `Use startup-pod. Continue.` It picks up from the status saved in your project.
-
-## Why use it
-
-- **You decide, it does the rest.** Every question has clear options, a recommendation and room for your own answer. A new product needs at most five. The rest become sensible defaults that you confirm once.
-- **You see the design before the code.** Compare directions built on real references, pick a color palette, then click through a working preview. Engineers copy the preview you approved. Have your own references? Send them and they lead.
-- **It works like a team.** Design and engineering run side by side, and backend and frontend build in parallel.
-- **Someone else checks the work.** Bugs start with a failing test. Finished features go to a separate QA that did not write the code. In [a full test run](tests/evidence/r2/native-claude.md), QA found a failure that the builders had missed, and it was fixed before the final report.
-- **No paperwork pile.** Documents are short, have fixed size limits and exist only when the next person needs them. A bug fix creates none.
-- **Nothing goes live by surprise.** "Looks great" is not permission to publish. Pushing, deploying and buying each need their own yes.
+Came back later? Say `Use startup-pod. Continue.` Your team picks up from the status saved in your project.
 
 ## How it works
 
@@ -75,16 +109,6 @@ flowchart TB
 ```
 
 *Blue steps are your decisions. Say no and the pod revises only that part, then asks again. Direction, colors and preview are skipped when your product already has a design system.*
-
-**A question looks like this**, translated from that test run:
-
-> **When a customer pays, what does the money count toward?**
->
-> 1. **Their total debt (recommended):** just type the amount, fastest when the shop is busy.
-> 2. **One specific purchase:** you see which purchase is unpaid, but must pick it at every payment.
-> 3. **Their total, clearing the oldest first:** still fast and shows how old a debt is, but the app gets more complex.
->
-> Reply with a number, or type your own answer.
 
 ## The skills
 
