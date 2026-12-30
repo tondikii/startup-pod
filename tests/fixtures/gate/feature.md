@@ -1,1 +1,0 @@
-Local browser app, saved items page. Founder message 7 approved G1 v1. Flow List → Saved → Clear, with an empty state and back. QA started. Direction review d1: A dense table with blue accents, B roomy cards with green highlights. Founder message 12: “Revise A, larger text. I haven't chosen a palette yet.” Starter ready, no preview yet. No paid or external services.

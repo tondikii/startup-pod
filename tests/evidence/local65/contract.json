@@ -1,8 +1,0 @@
-{
-  "version": 1,
-  "itemId": "^[A-Za-z0-9_-]{1,64}$",
-  "auth": "Authorization: Bearer <token>",
-  "list": {"method":"GET","path":"/items","200":{"items":[{"itemId":"A1","name":"Tea"}]}},
-  "order": {"method":"POST","path":"/orders","body":{"itemId":"A1","quantity":1},"201":{"orderId":"o1"}},
-  "errors": {"400":"bad_json","401":"unauthorized","404":"unknown_item","415":"json_required","422":"invalid_order","500":"internal"}
-}

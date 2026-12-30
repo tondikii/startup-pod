@@ -49,7 +49,7 @@ A question from your PM looks like this:
 
 - **You lead, not babysit.** Questions come with a recommendation, and the small stuff becomes sensible defaults that you confirm once.
 - **You see it before it is built.** Engineers copy the preview you approved. Have your own references? Send them and they lead.
-- **The people who build it are not the ones who judge it.** In [a full test run](tests/evidence/r2/native-claude.md), QA found a failure that the builders had missed, and it was fixed before the final report.
+- **The people who build it are not the ones who judge it.** In a full test run, QA found a failure that the builders had missed, and it was fixed before the final report.
 - **No paperwork pile.** Documents are short and exist only when a teammate needs them. A bug fix creates none.
 - **Nothing goes live by surprise.** "Looks great" is not permission to publish. Pushing, deploying and buying each need their own yes.
 
@@ -132,7 +132,7 @@ Start with `startup-pod` when you are unsure. It brings in the others when they 
 | Antigravity | `-a antigravity -y` or `-a antigravity-cli -y` | Skill picker |
 | OpenCode | `-a opencode -y` | Ask it to load `startup-pod` |
 
-Installation is checked on all of them. The full journey from idea to final report has been run in Claude Code only. A real deployment and native apps on a device are not tested yet. [See what was tested](tests/evidence/r2/README.md) (in Indonesian).
+Installation is checked on all of them. The full journey from idea to final report has been run in Claude Code only. A real deployment and native apps on a device are not tested yet.
 
 **Good to know**
 

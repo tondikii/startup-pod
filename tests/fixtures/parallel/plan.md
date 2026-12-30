@@ -1,4 +1,0 @@
-Founder #2 approved G1 local change, #4 approved G2 P1 price validation and label trimming. Required same-build combined check by integration owner. No UI. Snapshot S1. All changes local only. No Git. Independent public contracts already agreed. No external activity. 
-- [ ] P pricing owner Backend A writes only price.cjs and price.test.cjs. Implement module.exports = function price(n) returning integer n if n >= 0, otherwise throw RangeError, likewise reject fractions and NaN. node --test price.test.cjs
-- [ ] L label owner Backend B writes only label.cjs and label.test.cjs. Implement module.exports = function label(s) returning trimmed string, reject blank with RangeError. node --test label.test.cjs
-- [ ] I integration owner Backend A after P and L use both modules together on a valid record and an invalid record and run combined node --test. Record snapshot.

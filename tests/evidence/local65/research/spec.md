@@ -1,1 +1,0 @@
-Founder turn 3 G1 approved. Mobile museum web guide, one-handed use in low light. PF1 scan label, read exhibit details and resume camera. PF2 enter code when camera permission denied. No accounts. Main content includes long bilingual labels, curators want optional donations outside agreed scope. Starter pending. Local research archive below contains mock references only.

@@ -4,7 +4,7 @@ import path from 'node:path'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 const skills = ['pod-build', 'pod-design', 'pod-discover', 'pod-fix', 'pod-ship', 'startup-pod']
-// Bytes an agent reads before it can act. Raise a limit only with a reason in PLAN-R2.md.
+// Bytes an agent reads before it can act. Raise a limit only with a reason in the commit message.
 const startup = {
   'pod-fix': [4096, 'SKILL.md'],
   'startup-pod': [9216, 'SKILL.md', 'references/shared/record.md', 'references/shared/ask.md'],
@@ -27,7 +27,7 @@ for (const skill of skills.filter(s => fs.existsSync(path.join('skills', s, 'SKI
     visited.add(file)
     if (!file.endsWith('.md')) return
     const src = norm(path.join(root, file))
-    if (/BRAINSTORM\.md|BUILD\.md|HANDOFF\.md|PLAN-R2|(?<![A-Za-z])[A-Za-z]:[\\/]|\/Users\/|\/home\//.test(src)) failures.push(`${skill}/${file} mentions an authoring file or absolute path`)
+    if (/(?<![A-Za-z])[A-Za-z]:[\\/]|\/Users\/|\/home\//.test(src)) failures.push(`${skill}/${file} mentions an absolute path`)
     for (const [, raw] of src.replace(/`[^`\n]*`/g, '').matchAll(/\]\(([^)]+)\)/g)) {
       if (/^https?:/.test(raw)) continue
       const target = path.posix.join(path.posix.dirname(file), raw.split('#')[0])

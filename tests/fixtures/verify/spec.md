@@ -1,3 +1,0 @@
-Mobile simulated player. Approved G1 scope PF04 per founder turn 3. Turn 8 approved G2 design, contract and plan. Turn 14 approved G3 on candidate v1 for QA. No release requested. Project-local Node, no network.
-AC503: When B becomes active while A is awaiting retry, B alone must be visible after A's retry finishes. Audio must continue. AC502: missing text must remain empty. Translation fallback is outside scope.
-Plan: confirm AC503 and AC502. Independent QA reported that A overwrote B after retry in v1. Reviewer found no identity guard after awaiting retry. Owner FE handles player.cjs. Engineer test files *.test.cjs use node --test. Full mobile target unavailable. User research on interpretation not yet done.
