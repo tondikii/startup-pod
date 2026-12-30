@@ -1,23 +1,30 @@
 ---
 name: pod-design
-description: "Design the UI of a web or mobile app from real, award-level references shown as images, then a running preview of one or two screens before the rest. Use for a new look, a redesign, screen flows or design inspiration. For a UI bug use pod-fix."
+description: "Design, extend, revise or audit the UI of a web or mobile app: user flow, two or three directions with real reference images, then a clickable HTML preview engineers can copy exactly. Use for a new look, a redesign, screen flows or design inspiration. For a UI bug use pod-fix."
 ---
 
-# Design from real references
+# Design the experience
 
 Read [how to ask](references/shared/ask.md) and [approvals](references/shared/record.md) first, and [host notes](references/shared/hosts.md) before showing images. When working with others, follow [delegation rules](references/shared/team.md).
 
-Start from the approved spec. Without one, read the project and settle audience, core task and platform with at most three questions. If the scope itself is unclear, use [pod-discover](../pod-discover/SKILL.md).
+Start from the approved spec, the existing UI and any assets the founder supplied. Establish who uses it, on what device, where, how often, their main decision, what a mistake costs and the character of the product. Ask at most three questions, only for gaps that change the design. If the scope itself is unclear, use [pod-discover](../pod-discover/SKILL.md).
 
-If the product already has a design system, reuse it. Skip Direction and Preview. A control or state added to an existing screen needs only words in the plan. A whole new screen or flow is built inside the app on fixture data and shown with the plan. Never make a separate mockup file.
+## Pick the job
+
+- **New look or redesign** — follow the order below.
+- **Existing design system** — reuse it and skip Direction and Preview. A control or state added to an existing screen needs only words in the plan. A whole new screen or flow is built inside the app on fixture data and shown with the plan. No separate HTML.
+- **Revision** — change only what was asked. Decide whether the feedback concerns one spot, a shared style, the flow, the contract or a business rule, then update the affected screens and leave the rest.
+- **Audit** — reproduce the current behavior first. List each finding as blocked task, friction or preference, with screen size, steps, evidence and correction. Change nothing unless asked.
+- **Research only** — stop after the recommendation.
 
 ## Order of work
 
 1. **Two tracks at once.** One worker maps the [flow](references/ux.md). Another gathers [visual references](references/research.md). Neither waits for the other.
-2. **Direction.** Show three directions made of real images in the conversation and ask the founder to choose. Stop there for screens. Flow, test planning and the starter continue.
-3. **Preview.** When the direction is chosen and the starter runs, build one or two core screens in the real framework following [craft](references/craft.md). Ask Yes or No. On No, revise only those screens.
-4. **Expand.** After Yes, settle tokens and components, then build the remaining screens on fixture data and inspect them all.
+2. **Direction.** Show two or three different directions with images, sources and one recommendation. Stop there for screens. Flow, test planning and the starter continue.
+3. **Preview.** Build one to three representative screens as a clickable HTML, CSS and JavaScript preview following [craft](references/craft.md). It does not wait for the starter. Show it early and ask Yes or No. On No, revise only what the answer concerns.
+4. **Expand.** After Yes, design the remaining screens and states the same way and inspect them all.
+5. **Hand over.** Give the frontend engineer what [craft](references/craft.md) lists, answer their questions, and compare the ported screens with yours.
 
-Hand over the screens, the way to open them, `design.md` and what is still simulated. Feature logic belongs to [pod-build](../pod-build/SKILL.md).
+Tell the founder how to open the screens and what is still simulated. Product code belongs to [pod-build](../pod-build/SKILL.md).
 
-Record in `design.md`, at most 80 lines: chosen direction and what was mixed in, reference links with the idea taken from each, tokens, component rules that are not obvious from the code.
+Record in `design.md`, at most 80 lines: intent, chosen direction and what was mixed in, patterns to avoid, reference links with the idea taken from each, where tokens and screens live, component rules that are not obvious from the code, screens ready and open gaps.

@@ -22,7 +22,7 @@ Add `-a codex -y` (or `claude-code`, `antigravity`, `antigravity-cli`, `opencode
 |---|---|---|
 | `startup-pod` | Take an idea or a feature all the way, or resume a project | You decide on each approval |
 | `pod-discover` | Turn a rough idea into a short spec through a quick interview | You approve the scope |
-| `pod-design` | Choose a look from real, high-quality references, then try real screens | You approve the screens |
+| `pod-design` | Choose a look from real references, then click through an HTML preview that engineers copy exactly | You approve the screens |
 | `pod-build` | Set up the project, plan it and build features in parallel | The feature works end to end |
 | `pod-ship` | Test and review independently, then release if you allow it | You have a clear verdict |
 | `pod-fix` | Fix a bug or make a small change, with proof | The fix is tested |
@@ -51,7 +51,9 @@ A new look adds two choices, the direction and a preview of the first screens. P
 
 **Questions you can click.** One question at a time with three options, a recommendation and room for your own answer. A new product needs at most five. The rest become defaults that you confirm once.
 
-**References you can see.** Directions are built from images of real products and award-recognized sites, with links to explore.
+**References you can see.** You compare two or three directions, each with images from design galleries and live products, source links, the trade-off and a recommendation.
+
+**A design that survives the build.** A new look is designed in plain HTML, CSS and JavaScript, so you can try it before the app exists. The frontend engineer ports it to your framework and compares both at the same screen sizes. Products with a design system are designed directly in the app.
 
 **Proof over paperwork.** Bugs start with a failing test. A running starter comes before architecture documents. QA checks the integrated product independently.
 

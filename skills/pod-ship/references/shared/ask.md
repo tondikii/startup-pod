@@ -13,7 +13,7 @@ Ask through the host's own question tool so the founder can click. Look at the t
 ## Decisions
 
 - **One question per call, then wait.** Shape the next question from the answer. Never send a numbered questionnaire.
-- Give exactly three options that lead to different products or results. Put your recommendation first and mark it as recommended. State each option's consequence in one short sentence.
+- Give exactly three options, or two when choosing a design direction, that lead to different products or results. Put your recommendation first and mark it as recommended. State each option's consequence in one short sentence.
 - Use the founder's language and everyday words. No internal IDs, no role names, no unexplained jargon.
 - Ask only when the answer changes what gets built and the project cannot tell you. Budget: Product 5, Feature 3, Fix 1. Turn everything else into a recommended default and confirm the defaults together, once.
 - Workers never address the founder. They return the question, why it matters, three options and a recommendation.

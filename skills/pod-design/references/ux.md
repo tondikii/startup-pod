@@ -11,4 +11,6 @@ Look at how two or three good products handle the same task, then choose the sho
 
 Leave layout, type, color and motion to design. Do not repeat business rules, refer to their ID.
 
+Example of a critical flow: customer, J1. Home → day and venue → open times with prices → summary → sign in if needed, keeping the choice → confirm. If the time was just taken, clear the choice, say so, reload and return focus to the times.
+
 Walk every critical journey from each entry, including back, cancel, retry and a refused permission. Remove dead ends. Return a missing business rule to the main agent as a question with a recommended default. If a later change alters agreed behavior, name the affected IDs so tests and contracts follow.

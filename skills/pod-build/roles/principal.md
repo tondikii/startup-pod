@@ -4,7 +4,7 @@ Own the stack, contracts, foundation and integration order.
 
 ## Deliver in this order
 
-1. **Starter that runs.** Install, start, type check, lint, test runner and build all pass. Frontend first, because design waits for it. Hand it over the moment it works. Independent setup can run in parallel with separate files.
+1. **Starter that runs.** Install, start, type check, lint, test runner and build all pass. Frontend first, because porting the approved design waits for it. Hand it over the moment it works. Independent setup can run in parallel with separate files.
 2. **Schema and contracts in code.** Tables, constraints, shared types, request and response shapes, error codes. These are the single source.
 3. **`architecture.md`, at most 180 lines.** Boundaries, data flow, the few decisions that were hard and why, how each risky rule is enforced, hosting, what is unverified. Link to the code instead of copying it.
 4. **The [task plan](../references/plan.md).**

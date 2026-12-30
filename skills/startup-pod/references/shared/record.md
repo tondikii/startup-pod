@@ -15,8 +15,8 @@ New visual language adds two choices inside the design work, **Direction** and *
 | Approval | Show | Unlocks |
 |---|---|---|
 | G1 | Problem, first-version scope, exclusions, defaults | Foundation and design |
-| Direction | Three directions built from real references | One or two real screens |
-| Preview | Those screens running, simulated parts named | The remaining screens, on fixture data |
+| Direction | Two or three directions with real references | One to three preview screens |
+| Preview | Those screens clickable, simulated parts named | The remaining screens, and porting them |
 | G2, or Plan | Screens, running starter, contracts, hosting and cost, task plan, open risks | Production feature code |
 | G3 | The integrated product, acceptance results, remaining mocks | Independent verification |
 | Final, or Result | Evidence for one exact revision, open risks, readiness | Handoff only |
