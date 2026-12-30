@@ -27,7 +27,7 @@ for (const skill of skills.filter(s => fs.existsSync(path.join('skills', s, 'SKI
     visited.add(file)
     if (!file.endsWith('.md')) return
     const src = norm(path.join(root, file))
-    if (/BRAINSTORM\.md|BUILD\.md|HANDOFF\.md|PLAN-R2|(?<![a-z])[A-Z]:[\\/]|\/Users\/|\/home\//i.test(src)) failures.push(`${skill}/${file} mentions an authoring file or absolute path`)
+    if (/BRAINSTORM\.md|BUILD\.md|HANDOFF\.md|PLAN-R2|(?<![A-Za-z])[A-Za-z]:[\\/]|\/Users\/|\/home\//.test(src)) failures.push(`${skill}/${file} mentions an authoring file or absolute path`)
     for (const [, raw] of src.matchAll(/\]\(([^)]+)\)/g)) {
       if (/^https?:/.test(raw)) continue
       const target = path.posix.join(path.posix.dirname(file), raw.split('#')[0])
