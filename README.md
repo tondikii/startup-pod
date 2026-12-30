@@ -44,22 +44,41 @@ The process fits the size of the work, so a small bug never goes through a big p
 | **Feature** in an existing product | The plan, then the result | One short file |
 | **New product** | Scope, plan, working build, final result | A few short files |
 
-A new look adds two choices: the design direction and a preview of the first screens.
+A new look adds the design choices: direction, colors and a preview of the first screens. `startup-pod` leads the whole journey and brings in the other skills.
 
 ```mermaid
-%%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"rankSpacing": 22, "nodeSpacing": 20, "padding": 8}}}%%
-flowchart LR
-    discover["Discover"] --> g1(["Scope?"])
-    g1 --> base["Starter<br/>and plan"] --> g2(["Plan?"])
-    g1 --> look["Design<br/>preview"] --> g2
-    g2 --> build["Build"] --> g3(["Works?"])
-    g3 --> ship["QA and<br/>review"] --> final(["Final?"])
-    final --> live["Release, if<br/>you allow it"]
+flowchart TB
+    ask(["Your request"])
+    ask -->|bug or small change| fix1["<b>pod-fix</b><br/>Failing test first"]
+    ask -->|feature| feat1["<b>startup-pod</b><br/>Settle the scope"]
+    ask -->|new product| disc["<b>pod-discover</b><br/>Interview and spec"]
+
+    fix1 -.->|unclear| fixq(["One question"]) --> fix2["Fix and check"]
+    fix1 --> fix2 --> fixdone(["Tested fix"])
+    fix1 -.->|bigger than a fix| feat1
+
+    feat1 --> fplan["<b>pod-build</b><br/>One-file plan"] --> fq(["Plan?"])
+    feat1 -.->|new screen or flow| fdes["<b>pod-design</b><br/>See it first"] --> fplan
+    fq --> fbuild["<b>pod-build</b><br/>Backend + frontend"] --> fship["<b>pod-ship</b><br/>QA, review, repairs"] --> fr(["Result?"])
+
+    disc --> g1(["Scope?"])
+    g1 --> base["<b>pod-build</b><br/>Running starter,<br/>architecture, hosting"]
+    g1 --> flow["<b>pod-design</b><br/>Screen flow"] --> cases["<b>pod-build</b><br/>Test cases"]
+    g1 --> refs["<b>pod-design</b><br/>References"] --> dir(["Direction?<br/>Colors?"]) --> prev["Clickable preview"] --> pq(["Preview?"]) --> screens["Remaining screens,<br/>first one ported to the app"]
+    base --> plan["<b>pod-build</b><br/>Task plan"]
+    cases --> plan
+    screens --> plan
+    plan --> g2(["Plan?"]) --> build["<b>pod-build</b><br/>Backend + frontend"] --> g3(["Working build?"]) --> ship["<b>pod-ship</b><br/>QA, review, repairs"] --> final(["Final?"])
+
+    fr --> rel(["Release?"])
+    final --> rel
+    rel -->|separate yes| live["<b>pod-ship</b><br/>Release"]
+
     classDef you fill:#2438a6,stroke:#2438a6,color:#ffffff
-    class g1,g2,g3,final you
+    class fixq,fq,fr,g1,dir,pq,g2,g3,final,rel you
 ```
 
-*Blue steps are your decisions.*
+*Blue steps are your decisions. Say no and the pod revises only that part, then asks again. Direction, colors and preview are skipped when your product already has a design system.*
 
 **A question looks like this**, translated from the test run:
 
