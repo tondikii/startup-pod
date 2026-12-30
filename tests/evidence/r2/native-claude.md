@@ -36,7 +36,7 @@ Sesudah perbaikan, siklus penuh tidak diulang. Yang diulang hanya potongan yang 
 |---|---|---|---|
 | Opus 5.6, deskripsi lama | 2/2 | 2/2 | tidak diuji |
 | Sonnet 5.6, deskripsi lama | 0/3 | 0/3 | 1/1 |
-| Sonnet 5.6, baru | 4/4 | 3/3 dengan `pod-design` di branch desain | 1/1 |
+| Sonnet 5.6, baru | 4/4 | 9/12 dengan deskripsi `pod-design` hasil gabungan (`147557b`), 12/12 setelah deskripsinya diperjelas | 1/1 |
 | Haiku 5.5, lama dan baru | 0/4 | 0/2 lama, 2/2 versi uji | 0/4 |
 
 Dengan model kecil, panggil skill lewat namanya.
