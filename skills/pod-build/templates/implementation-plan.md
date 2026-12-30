@@ -1,6 +1,6 @@
 # {Outcome} · plan
 
-{Status block}
+{Leave this line. The main agent moves the status block here from the spec}
 
 Goal: {observable result, journey and criteria IDs}. Not included: {exclusions}.
 Shared: {contract, schema and standards links, fixtures, test environment}

@@ -16,7 +16,7 @@ Allowed now: setup, schema, contracts, fixture UI, planning. Not yet: feature lo
 1. The [Principal](roles/principal.md) delivers a **running starter and the schema in code first**, then `architecture.md`. When the target is online and not already fixed, [DevOps](roles/devops.md) narrows hosting at the same time.
 2. As soon as the flow is ready, or the contract when there is no UI, the [test planner](roles/qa-plan.md) writes the cases.
 3. The Principal turns the scope into [one task plan](references/plan.md).
-4. Reconcile before asking: every acceptance criterion has a task and a case, every screen state exists in the contract, names match, open decisions are resolved or listed.
+4. Reconcile before asking: every acceptance criterion has a task and a case, every screen state exists in the contract, names match, open decisions are resolved or listed. Then move the status block from the spec to the top of the plan and leave a one-line pointer in the spec, so only one status exists.
 
 For a feature in an existing product, skip setup and hosting and keep plan, contract changes and cases in the single feature file.
 
