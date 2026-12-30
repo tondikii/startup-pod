@@ -109,20 +109,67 @@ Each skill also works on its own:
 
 A new visual style adds two quick choices: the direction and a preview.
 
+**Three lanes, one entrance.** `startup-pod` picks the lightest lane that fits. Yellow is your decision, blue is the pod's work and green is what you get.
+
 ```mermaid
 flowchart LR
-    idea([Idea]) --> discover["pod-discover<br/>interview and spec"] --> g1{Scope}
-    g1 --> base["pod-build<br/>starter and plan"]
-    g1 --> look["pod-design<br/>direction and preview"]
-    base --> g2{Plan}
-    look --> g2
-    g2 --> build["pod-build<br/>features"] --> g3{Working build}
-    g3 --> ship["pod-ship<br/>QA and review"] --> final{Final}
-    final -->|separate permission| live([Release])
-    bug([Bug]) --> fix["pod-fix"] --> done([Tested fix])
+    ask([Your request]) --> fix("<b>Fix</b><br/>one question if unclear,<br/>failing test, then repair")
+    ask --> feature("<b>Feature</b><br/>scope and one-file plan")
+    ask --> product("<b>Product</b><br/>interview and spec")
+    fix --> fixed([Tested fix])
+    feature --> plan{{Plan}} --> fbuild("Build and<br/>independent checks") --> result{{Result}} --> ready([Ready to release])
+    product --> scope{{Scope}} --> more("Full journey<br/>shown below") --> final{{Final}} --> ready
+    classDef work fill:#dbeafe,stroke:#3b82f6,color:#1e3a5f
+    classDef you fill:#fde68a,stroke:#d97706,color:#451a03,font-weight:bold
+    classDef done fill:#bbf7d0,stroke:#16a34a,color:#14532d
+    class fix,feature,product,fbuild,more work
+    class plan,result,scope,final you
+    class ask,fixed,ready done
 ```
 
-Diamonds are your decisions. While you decide, the pod continues any work that does not depend on your answer.
+**The full journey of a new product.** Every phase waits for your approval before the next one starts. Steps with separate starting points run in parallel when your agent supports it.
+
+```mermaid
+flowchart TB
+    subgraph P1["1 · Discover"]
+        direction LR
+        idea([Your idea]) --> discover("<b>pod-discover</b><br/>interview and spec") --> g1{{Scope}}
+    end
+
+    subgraph P2["2 · Foundation and design"]
+        direction LR
+        refs("<b>pod-design</b><br/>real references") --> direction{{Direction}} --> preview("<b>pod-design</b><br/>1–2 real<br/>screens") --> look{{Preview}} --> screens("<b>pod-design</b><br/>remaining<br/>screens") --> tasks("<b>pod-build</b><br/>one task<br/>plan") --> g2{{Plan}}
+        starter("<b>pod-build</b><br/>running starter<br/>and schema") --> preview
+        starter --> arch("<b>pod-build</b><br/>architecture<br/>and hosting") --> tasks
+        flow("<b>pod-design</b><br/>user flow") --> cases("<b>pod-build</b><br/>test cases") --> tasks
+    end
+
+    subgraph P3["3 · Build"]
+        direction LR
+        back("<b>pod-build</b><br/>backend") --> whole("<b>pod-build</b><br/>integrate feature<br/>by feature") --> g3{{Working build}}
+        front("<b>pod-build</b><br/>frontend") --> whole
+    end
+
+    subgraph P4["4 · Verify and ship"]
+        direction LR
+        qa("<b>pod-ship</b><br/>independent QA") --> repair("<b>pod-ship</b><br/>repair, recheck,<br/>verdict") --> g4{{Final}} --> handoff([Ready to<br/>release]) -.-> permit{{Separate yes}} -.-> live([Live and<br/>checked])
+        review("<b>pod-ship</b><br/>code review") --> repair
+        target("<b>pod-ship</b><br/>release check") --> repair
+    end
+
+    P1 --> P2 --> P3 --> P4
+
+    classDef work fill:#dbeafe,stroke:#3b82f6,color:#1e3a5f
+    classDef you fill:#fde68a,stroke:#d97706,color:#451a03,font-weight:bold
+    classDef done fill:#bbf7d0,stroke:#16a34a,color:#14532d
+    classDef phase fill:transparent,stroke:#8b949e,stroke-dasharray:4 4
+    class discover,refs,preview,screens,tasks,starter,arch,flow,cases,back,front,whole,qa,review,target,repair work
+    class g1,direction,look,g2,g3,g4,permit you
+    class idea,handoff,live done
+    class P1,P2,P3,P4 phase
+```
+
+Say no at any point and only the affected part is revised, then you are asked again. While you decide, the pod continues any work that does not depend on your answer.
 
 ## Works with your agent
 
